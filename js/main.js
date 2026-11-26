@@ -34,6 +34,27 @@ filterButtons.forEach(button => {
   });
 });
 
+// Hero stack: copy the case-study mockups into two tilted columns that scroll slowly.
+// Each column holds its tiles twice so the -50% animation loops without a seam.
+const cols = document.querySelectorAll(".hero__stack .col");
+const mocks = [...document.querySelectorAll(".project-card .thumb .mock")];
+if (cols.length === 2 && mocks.length) {
+  const sets = [mocks.filter((_, i) => i % 2 === 0), mocks.filter((_, i) => i % 2 === 1)];
+  cols.forEach((col, i) => {
+    for (let copy = 0; copy < 2; copy++) {
+      // repeat the set so a column is always taller than the hero
+      for (let rep = 0; rep < 2; rep++) {
+        sets[i].forEach(mock => {
+          const tile = document.createElement("div");
+          tile.className = "tile";
+          tile.appendChild(mock.cloneNode(true));
+          col.appendChild(tile);
+        });
+      }
+    }
+  });
+}
+
 // Copyright year
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();

@@ -9,14 +9,14 @@
   <meta property="og:description" content="ERP, POS and operations systems in Python/Django, plus product and delivery work. Case studies inside.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=7">
 </head>
 <body>
 
 <header class="navbar">
   <div class="wrap">
-    <a href="#" class="logo">AlHaque<span>.</span></a>
+    <a href="#" class="logo"><span class="logo__mark">MH</span><span class="logo__name">M. Hamidy C. C. Al Haque</span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav id="navMenu">
       <a href="#work">Work</a>
@@ -31,25 +31,38 @@
 <main>
 
   <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Backend engineer · Technical product · Bandung, Indonesia</p>
-      <h1>I turn business processes into <em>working software.</em></h1>
-      <p class="lede">
-        Backend engineer for ERP, POS and operations systems (Python, Django, PostgreSQL),
-        who also works with the business side to decide what to build.
-      </p>
-      <div class="actions">
-        <a href="#work" class="btn btn-dark">See case studies</a>
-        <a href="assets/cv/MHamidyCCAlHaque-Engineer.pdf" class="btn" target="_blank" rel="noopener">CV · Engineering</a>
-        <a href="assets/cv/MHamidyCCAlHaque-Product.pdf" class="btn" target="_blank" rel="noopener">CV · Product &amp; Project</a>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Open to work · Bandung or remote</p>
+        <h1 id="hero-title">
+          <span class="hero__name">M. Hamidy C. C. Al Haque</span>
+          <span class="hero__rest">Backend engineer for <em>ERP &amp; POS</em> systems.</span>
+        </h1>
+        <p class="hero__lede">Python · Django · PostgreSQL, plus the product side.</p>
+        <div class="actions">
+          <a href="#work" class="btn btn-primary">See my work</a>
+          <a href="assets/cv/MHamidyCCAlHaque-Engineer.pdf" class="btn btn-secondary" target="_blank" rel="noopener">CV · Engineering</a>
+          <a href="assets/cv/MHamidyCCAlHaque-Product.pdf" class="btn btn-secondary" target="_blank" rel="noopener">CV · Product</a>
+        </div>
       </div>
+      <!-- Case-study mockups scroll slowly in two tilted columns (filled in by main.js). -->
+      <div class="hero__stack" aria-hidden="true">
+        <div class="stack-tilt">
+          <div class="col col--up"></div>
+          <div class="col col--down"></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="stats-strip">
+    <div class="wrap">
       <div class="stats">
-        <div class="stat"><b>6 yrs</b><span>building software since 2020</span></div>
-        <div class="stat"><b>3</b><span>production products I shipped code to at Stamps</span></div>
-        <div class="stat"><b>168</b><span>merged commits at Stamps, Apr–Jul 2026</span></div>
-        <div class="stat"><b>2 MSc</b><span>Computer Science, UGM &amp; NCU Taiwan</span></div>
+        <div class="stat"><b>6 yrs</b><span>building software</span></div>
+        <div class="stat"><b>3</b><span>products shipped at Stamps</span></div>
+        <div class="stat"><b>168</b><span>commits in 4 months</span></div>
+        <div class="stat"><b>2 MSc</b><span>CS, UGM &amp; NCU Taiwan</span></div>
       </div>
     </div>
   </section>
@@ -58,8 +71,8 @@
   <section class="section section-alt" id="work">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Selected work</p>
-        <h2>Case studies</h2>
+        <h2>Selected work</h2>
+        <p>Mockups with sample data. Real code and data are private.</p>
       </div>
 
       <div class="filters" role="toolbar" aria-label="Filter case studies">
@@ -75,7 +88,7 @@
         <!-- Ordering & POS -->
         <a class="project-card" data-category="backend product" href="projects/ordering-platform.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock">
+            <div class="mock m-orange">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / modifier groups</span></div>
               <div class="mock-body">
                 <div class="mock-row"><h5>Iced Latte · Modifier groups</h5><span class="mbtn">Save order</span></div>
@@ -98,7 +111,7 @@
         <!-- Field sales portal -->
         <a class="project-card" data-category="backend product" href="projects/field-sales-portal.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock">
+            <div class="mock m-green">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">portal / advance-payments / new</span></div>
               <div class="mock-body">
                 <div class="mock-row"><h5>Stock advance · Sales rep #SR-104</h5><span class="pill warn">Needs regional approval</span></div>
@@ -124,7 +137,7 @@
         <!-- Loyalty -->
         <a class="project-card" data-category="backend" href="projects/loyalty-platform.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock">
+            <div class="mock m-violet">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">merchant / members / statuses</span></div>
               <div class="mock-body">
                 <div class="mock-row"><h5>Membership statuses</h5><span class="mbtn ghost">+ Add status</span></div>
@@ -151,7 +164,7 @@
         <!-- Dealership ERP -->
         <a class="project-card" data-category="backend product pmo" href="projects/dealership-erp.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock">
+            <div class="mock m-blue">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / workshop / stock-movement</span></div>
               <div class="mock-body">
                 <div class="mock-row"><h5>Spare parts · movement class</h5><span class="sub">last 12 months</span></div>
@@ -179,7 +192,7 @@
         <!-- DAA simulation -->
         <a class="project-card" data-category="backend data" href="projects/daa-simulation.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock">
+            <div class="mock m-sky">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">sim / batch-run / encounters</span></div>
               <div class="mock-body">
                 <div class="mock-row"><h5>Encounter batch #42</h5><span class="pill ok">Faster than real time</span></div>
@@ -205,7 +218,7 @@
         <!-- Thesis -->
         <a class="project-card" data-category="data" href="projects/financial-distress.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock">
+            <div class="mock m-pink">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">research / serial-combination / results</span></div>
               <div class="mock-body">
                 <div class="mock-row"><h5>Proposed vs stacking baseline</h5><span class="sub">362 Taiwanese companies</span></div>
@@ -237,7 +250,6 @@
   <section class="section" id="tracks">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">What I do</p>
         <h2>Roles I'm looking for</h2>
         
       </div>
@@ -270,7 +282,6 @@
   <section class="section section-alt" id="experience">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Experience</p>
         <h2>Where I've worked</h2>
       </div>
       <div class="timeline">
@@ -318,7 +329,6 @@
   <section class="section" id="code">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Public code</p>
         <h2>Smaller things you can read</h2>
       </div>
       <div class="repo-grid">
@@ -353,7 +363,8 @@
           <h2>Hiring for backend, product or delivery?</h2>
         </div>
         <div class="contact-links">
-          <a href="mailto:mhcalhaque@gmail.com"><span>Email</span><span>→</span></a>
+          <a class="wa" href="https://wa.me/6281233309023?text=Hi%20Hamidy%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 448 512" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32 100.9 32 1 131.9 1 254.9c0 39.1 10.2 77.3 29.7 110.8L0 480l117.1-30.7c32.2 17.6 68.4 26.9 105.2 26.9h.1c123 0 223.9-99.9 223.9-222.9 0-59.3-23.1-115.1-65.4-157.2zM223.9 438.7c-33.1 0-65.5-8.9-93.8-25.7l-6.7-4-69.4 18.2 18.5-67.6-4.4-7C49.7 322.5 40 289.1 40 254.9 40 153.4 122.4 71 224 71c49.2 0 95.4 19.2 130.2 54.1 34.8 34.8 53.9 81 53.9 130.3-.1 101.6-82.6 183.3-184.2 183.3zm101-137.6c-5.5-2.7-32.6-16.1-37.7-18s-8.8-2.7-12.5 2.7c-3.7 5.5-14.3 18-17.5 21.7-3.2 3.7-6.5 4.1-12 1.4-32.5-16.2-53.8-28.9-75.2-65.5-5.7-9.8 5.7-9.1 16.2-30.3 1.8-3.7.9-6.9-.5-9.6s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.6 1.4-14.7 6.9c-5.1 5.5-19.3 18.9-19.3 46.1s19.8 53.5 22.6 57.2c2.7 3.7 39 59.5 94.4 83.4 13.2 5.7 23.5 9.1 31.6 11.7 13.3 4.2 25.4 3.6 35 .2 10.7-3.5 32.6-13.4 37.1-26.2 4.6-12.9 4.6-23.9 3.2-26.2-1.4-2.2-5.1-3.6-10.6-6.3z"/></svg>WhatsApp</span><span>+62 812-3330-9023</span></a>
+          <a href="mailto:mhcalhaque@gmail.com"><span>Email</span><span>mhcalhaque@gmail.com</span></a>
           <a href="https://linkedin.com/in/cc-alhaque" target="_blank" rel="noopener"><span>LinkedIn</span><span>→</span></a>
           <a href="https://github.com/cakkamidi" target="_blank" rel="noopener"><span>GitHub</span><span>→</span></a>
         </div>
@@ -370,6 +381,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=6"></script>
 </body>
 </html>

@@ -7,14 +7,14 @@
   <meta name="description" content="Case study: ERP modules for car dealership workshops at Tunas Ridean. Appointments, workshop and reception flows, stock-movement classification, OTP for data protection and automated reports.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=7">
 </head>
 <body>
 
 <header class="navbar">
   <div class="wrap">
-    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <a href="../index.html" class="logo"><span class="logo__mark">MH</span><span class="logo__name">M. Hamidy C. C. Al Haque</span></a>
     <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
   </div>
 </header>
@@ -46,7 +46,7 @@
         <div class="tags"><span>Inventory</span><span>Automation</span><span>Business rules</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-blue">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / parts / movement-analysis</span></div>
           <div class="mock-body">
             <div class="mock-row"><h5>Parts movement · last 12 months</h5><span class="mbtn ghost">Export</span></div>
@@ -55,6 +55,7 @@
               <div class="card-mini"><span class="sub">Slow / non-moving</span><b>1,083</b></div>
               <div class="card-mini"><span class="sub">Dead stock value</span><b>Rp 86M</b></div>
             </div>
+            <div class="chart-wrap"><span class="sub">Parts by movement class</span><div class="chart"><span style="--h:60%" data-v="412" data-l="Fast"></span><span style="--h:100%" data-v="683" data-l="Slow"></span><span class="dim" style="--h:59%" data-v="400" data-l="Non-moving"></span><span class="dim" style="--h:17%" data-v="118" data-l="Dead"></span></div></div>
             <div class="table-scroll"><table>
               <thead><tr><th>Part no.</th><th>Description</th><th class="num">Sold</th><th>Class</th></tr></thead>
               <tbody>
@@ -65,7 +66,8 @@
               </tbody>
             </table></div>
           </div>
-        </div>
+          <div class="insight">Parts are classed from their sales history, so dead stock shows up without spreadsheets.</div>
+          </div>
       </div>
     </div>
 
@@ -76,7 +78,7 @@
         <div class="tags"><span>Workflow design</span><span>ERP modules</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-blue">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / workshop / today</span></div>
           <div class="mock-body">
             <div class="flow">
@@ -94,7 +96,8 @@
               </tbody>
             </table>
           </div>
-        </div>
+          <div class="insight">One flow from booking to invoice, so every car's stage is clear at a glance.</div>
+          </div>
       </div>
     </div>
 
@@ -106,7 +109,7 @@
         <div class="tags"><span>Compliance</span><span>OTP</span><span>Security</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-blue">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / customers / verify</span></div>
           <div class="mock-body">
             <h5>Verify customer consent</h5>
@@ -118,7 +121,8 @@
             </div>
             <div class="mock-row"><span class="sub">Resend in 0:42</span><span class="mbtn">Verify</span></div>
           </div>
-        </div>
+          <div class="insight">Customers confirm with a one-time code, as part of the UU PDP data-protection work.</div>
+          </div>
       </div>
     </div>
 
@@ -130,7 +134,7 @@
         <div class="tags"><span>Scheduled jobs</span><span>FTP</span><span>Reporting</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-blue">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / jobs / scheduled</span></div>
           <div class="mock-body">
             <table>
@@ -142,7 +146,8 @@
               </tbody>
             </table>
           </div>
-        </div>
+          <div class="insight">Reports are built and delivered on a schedule, with no manual preparation.</div>
+          </div>
       </div>
     </div>
   </section>
@@ -153,6 +158,6 @@
   </nav>
 </main>
 
-<script src="../js/main.js?v=2"></script>
+<script src="../js/main.js?v=6"></script>
 </body>
 </html>

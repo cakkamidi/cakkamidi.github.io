@@ -7,14 +7,14 @@
   <meta name="description" content="Case study: backend work on a multi-store F&B ordering and POS platform at Stamps. Catalog tooling, payment gateway webhooks, Oracle Simphony sync and delivery workflows.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=7">
 </head>
 <body>
 
 <header class="navbar">
   <div class="wrap">
-    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <a href="../index.html" class="logo"><span class="logo__mark">MH</span><span class="logo__name">M. Hamidy C. C. Al Haque</span></a>
     <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
   </div>
 </header>
@@ -52,7 +52,7 @@
         <div class="tags"><span>Webhooks</span><span>Payments</span><span>API client</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-orange">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">payment flow · sample order #A-2291</span></div>
           <div class="mock-body">
             <div class="flow">
@@ -71,7 +71,8 @@
               </tbody>
             </table>
           </div>
-        </div>
+          <div class="insight">Payment status is updated from the gateway's webhook, so each order matches what the gateway confirmed.</div>
+          </div>
       </div>
     </div>
 
@@ -87,7 +88,7 @@
         <div class="tags"><span>Django admin</span><span>Import/export</span><span>Validation</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-orange">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / iced-latte / modifier-groups</span></div>
           <div class="mock-layout">
             <div class="mock-side"><span>Products</span><span class="on">Modifier groups</span><span>Variant groups</span><span>Config sets</span><span>Inventory</span></div>
@@ -100,7 +101,8 @@
               <div class="drag">4 · Toppings <span class="sub">optional · 0–3</span></div>
             </div>
           </div>
-        </div>
+          <div class="insight">The order set here is the order customers see in the app, so ops can change menus without a developer.</div>
+          </div>
       </div>
     </div>
 
@@ -111,7 +113,7 @@
         <div class="tags"><span>UX safeguard</span><span>Inventory</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-orange">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / inventory / bulk-update</span></div>
           <div class="mock-body">
             <h5>Confirm price update</h5>
@@ -126,7 +128,8 @@
             </table>
             <div class="mock-row"><span class="mbtn ghost">Back</span><span class="mbtn">Confirm &amp; apply</span></div>
           </div>
-        </div>
+          <div class="insight">A preview step stops one bulk edit from quietly repricing many stores.</div>
+          </div>
       </div>
     </div>
 
@@ -137,7 +140,7 @@
         <div class="tags"><span>Email templates</span><span>Logistics</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-orange">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">email · material delivery</span></div>
           <div class="mock-body">
             <h5>Delivery DLV-0815 is on its way</h5>
@@ -154,7 +157,8 @@
               </tbody>
             </table>
           </div>
-        </div>
+          <div class="insight">Origin, destination and units in the email let the outlet check a delivery on arrival.</div>
+          </div>
       </div>
     </div>
 
@@ -165,14 +169,15 @@
         <div class="tags"><span>POS integration</span><span>Observability</span></div>
       </div>
       <div>
-        <div class="mock">
+        <div class="mock m-orange">
           <div class="mock-bar"><i></i><i></i><i></i><span class="url">logs · simphony sync</span></div>
           <div class="mock-body mono" style="font-size:11.5px">
             <span>10:02:11 INFO  token refreshed · store=DAGO-01 · expires_in=3600</span>
             <span>10:05:40 INFO  item out of stock · sku=LAT-ICE-L · actor=ops.rina</span>
             <span>10:06:02 INFO  bulk import · 128 products · by=ops.rina · ok</span>
           </div>
-        </div>
+          <div class="insight">Every sync event records who did what, so a failed POS sync can be traced quickly.</div>
+          </div>
       </div>
     </div>
   </section>
@@ -183,6 +188,6 @@
   </nav>
 </main>
 
-<script src="../js/main.js?v=2"></script>
+<script src="../js/main.js?v=6"></script>
 </body>
 </html>
