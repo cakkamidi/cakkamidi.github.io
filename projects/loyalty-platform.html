@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loyalty Membership Statuses | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: redesigning membership statuses and transaction bonuses in Stamps' loyalty and CRM platform, including a data migration.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">Stamps · Jun–Jul 2026 · Backend developer</p>
+    <h1>Loyalty membership statuses</h1>
+    <p class="lede">
+      Stamps' 14-year-old loyalty and CRM platform. I reworked how membership statuses drive transaction bonuses.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Backend developer</dd></div>
+      <div><dt>Stack</dt><dd>Django, PostgreSQL, migrations</dd></div>
+      <div><dt>My commits</dt><dd>9 merged, +286 / −79 lines</dd></div>
+      <div><dt>Codebase</dt><dd>14 years old, 36k+ commits</dd></div>
+    </dl>
+    <p class="note">The screens below are redrawn mockups with sample data.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Membership statuses as real data</h3>
+        <p>Membership statuses needed to drive bonus rules on transactions.</p>
+        <ul>
+          <li>Schema change plus a data migration for existing bonus rules</li>
+          <li>Updated the logic and tests for transaction bonuses</li>
+        </ul>
+        <div class="tags"><span>Data migration</span><span>Refactoring</span><span>Tests</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">merchant / bonuses / weekend-double</span></div>
+          <div class="mock-body">
+            <h5>Transaction bonus: Weekend double points</h5>
+            <div class="field"><label>Applies to membership statuses</label>
+              <div class="input focus"><span class="pill warn">Gold</span> <span class="pill ok">Platinum</span></div></div>
+            <div class="grid-2">
+              <div class="field"><label>Multiplier</label><div class="input">2×</div></div>
+              <div class="field"><label>Days</label><div class="input">Sat, Sun</div></div>
+            </div>
+            <div class="alert ok">3,855 members match these statuses.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Fixes merchants noticed</h3>
+        <ul>
+          <li>Vouchers no longer crash when the user can't be found</li>
+          <li>Merchant selection now checks that the user really has access to that site</li>
+          <li>Landscape photos preview correctly in message templates</li>
+        </ul>
+        <div class="tags"><span>Bug fixing</span><span>Access control</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">merchant / messages / template</span></div>
+          <div class="mock-body">
+            <h5>Promo message preview</h5>
+            <div style="height:110px;border-radius:9px;background:linear-gradient(120deg,var(--accent-soft),var(--warn-soft));display:grid;place-items:center" class="sub">16:9 banner image</div>
+            <span><b>Weekend double points</b> · Show this message at the counter.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="field-sales-portal.html">← Field sales portal</a>
+    <a href="dealership-erp.html">Next: Dealership workshop ERP →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=2"></script>
+</body>
+</html>

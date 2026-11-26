@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Field Sales &amp; Distribution Portal | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: a Django portal for an FMCG brand's field sales network. Stock advances with approval rules, PO confirmation, per-product bonuses, faster reports and production fixes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">Stamps · client project · Jun–Jul 2026</p>
+    <h1>Field sales &amp; distribution portal</h1>
+    <p class="lede">
+      A portal for an FMCG brand's sales centers and door-to-door reps: stock advances, approvals, bonuses and reports. My most active repo.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Backend developer</dd></div>
+      <div><dt>Stack</dt><dd>Django, PostgreSQL, formsets, background jobs</dd></div>
+      <div><dt>My commits</dt><dd>103, +2.1k / −0.7k lines</dd></div>
+      <div><dt>Users</dt><dd>Sales reps, center heads, regional heads</dd></div>
+    </dl>
+    <p class="note">The client isn't named here. Screens are redrawn mockups with sample data, and the business rules are simplified.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Stock advance approvals</h3>
+        <ul>
+          <li>Advances with a zero total are approved automatically, so reps aren't left waiting</li>
+          <li>Fixed submitting after a form was cleared, and disabled double-submits</li>
+          <li>Validation when an advance changes sales center</li>
+        </ul>
+        <div class="tags"><span>Business rules</span><span>Validation</span><span>Permissions</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">portal / advances / new</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><h5>New stock advance · SR-104 · Center Cimahi</h5><span class="pill warn">Regional approval</span></div>
+            <div class="grid-3">
+              <div class="card-mini"><span class="sub">Owed to center</span><b>Rp 1.2M</b></div>
+              <div class="card-mini"><span class="sub">Rep limit</span><b>Rp 5.0M</b></div>
+              <div class="card-mini"><span class="sub">This advance</span><b>Rp 6.8M</b></div>
+            </div>
+            <div class="table-scroll"><table>
+              <thead><tr><th>Product</th><th class="num">Qty</th><th class="num">Value</th></tr></thead>
+              <tbody>
+                <tr><td>Yogurt drink 200ml</td><td class="num">120</td><td class="num">Rp 3,600,000</td></tr>
+                <tr><td>Fresh milk 250ml</td><td class="num">80</td><td class="num">Rp 2,400,000</td></tr>
+                <tr><td>Cheese slice pack</td><td class="num">16</td><td class="num">Rp 800,000</td></tr>
+              </tbody>
+            </table></div>
+            <div class="alert warn">This advance is over the rep's limit, so it goes to the regional head for approval.</div>
+            <div class="mock-row"><span class="mbtn ghost">Save draft</span><span class="mbtn">Submit for approval</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Per-product sales bonuses</h3>
+        <p>I built an input for setting compensation bonuses per product, using Django formsets
+          pre-filled with the current values:</p>
+        <ul>
+          <li>Validation against duplicates and against products outside the allowed product group</li>
+          <li>Saves only the rows that were checked</li>
+          <li>Currency formatting and the minimum level shown on the payout document</li>
+        </ul>
+        <div class="tags"><span>Formsets</span><span>Data integrity</span><span>UI</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / payouts / PO-3381 / bonus</span></div>
+          <div class="mock-body">
+            <h5>Compensation bonus per product</h5>
+            <div class="table-scroll"><table>
+              <thead><tr><th></th><th>Product</th><th>Min. level</th><th class="num">Bonus</th></tr></thead>
+              <tbody>
+                <tr><td>☑</td><td>Yogurt drink 200ml</td><td>Level 2</td><td class="num">Rp 150 / unit</td></tr>
+                <tr><td>☑</td><td>Fresh milk 250ml</td><td>Level 1</td><td class="num">Rp 100 / unit</td></tr>
+                <tr><td>☐</td><td>Cheese slice pack</td><td>Level 3</td><td class="num">—</td></tr>
+              </tbody>
+            </table></div>
+            <div class="mock-row"><span class="sub">2 of 3 products selected</span><span class="mbtn">Save bonuses</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Reports managers can use</h3>
+        <ul>
+          <li>Customer report showing each customer's sales center and distance, with the queries
+            reworked to fetch related rows in bulk instead of one at a time</li>
+          <li>Summary report export moved to a background job, so a large export doesn't hold up the page</li>
+          <li>Order report joined on the right date, the attendance report fills in dates for you,
+            and the reports index was reorganised</li>
+        </ul>
+        <div class="tags"><span>Query optimisation</span><span>Background jobs</span><span>Reporting</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / reports / customers</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><h5>Customer report</h5><span class="mbtn ghost">Export (runs in background)</span></div>
+            <div class="table-scroll"><table>
+              <thead><tr><th>Customer</th><th>Center</th><th class="num">Distance</th><th class="num">Orders (30d)</th></tr></thead>
+              <tbody>
+                <tr><td>Toko Sari Rasa</td><td>Cimahi</td><td class="num">1.8 km</td><td class="num">14</td></tr>
+                <tr><td>Warung Bu Ani</td><td>Cimahi</td><td class="num">3.2 km</td><td class="num">9</td></tr>
+                <tr><td>Kantin SMPN 5</td><td>Lembang</td><td class="num">—</td><td class="num">6</td></tr>
+              </tbody>
+            </table></div>
+            <span class="sub">Missing locations show "—" instead of breaking the report</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Production reliability</h3>
+        <p>I picked up a series of errors reported in Sentry and fixed their root causes rather than
+          hiding them:</p>
+        <ul>
+          <li>Missing product groups that caused KeyErrors in forms and goods receipt</li>
+          <li>Duplicate mobile numbers raising IntegrityErrors, now handled with validation and get_or_create</li>
+          <li>Network errors when checking bank payment status, now caught and logged with full detail</li>
+        </ul>
+        <div class="tags"><span>Sentry</span><span>Root-cause fixes</span><span>Unit tests</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">issues · resolved by me</span></div>
+          <div class="mock-body">
+            <table>
+              <thead><tr><th>Issue</th><th>Cause</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">KeyError: product_group</td><td>Item without group</td><td><span class="pill ok">Fixed</span></td></tr>
+                <tr><td class="mono">IntegrityError: mobile</td><td>Duplicate customer</td><td><span class="pill ok">Fixed</span></td></tr>
+                <tr><td class="mono">RemoteProtocolError</td><td>Bank status check</td><td><span class="pill ok">Fixed</span></td></tr>
+                <tr><td class="mono">TypeError: NoneType</td><td>Empty PO quantity</td><td><span class="pill ok">Fixed</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="ordering-platform.html">← F&amp;B ordering platform</a>
+    <a href="loyalty-platform.html">Next: Loyalty membership statuses →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=2"></script>
+</body>
+</html>

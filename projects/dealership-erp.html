@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dealership Workshop ERP | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: ERP modules for car dealership workshops at Tunas Ridean. Appointments, workshop and reception flows, stock-movement classification, OTP for data protection and automated reports.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">Tunas Ridean · Jan–Jul 2025 · System engineer</p>
+    <h1>Dealership workshop ERP</h1>
+    <p class="lede">
+      The ERP behind Daihatsu and BMW dealership workshops: appointments, workshop jobs, parts and reports.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>System engineer</dd></div>
+      <div><dt>Area</dt><dd>Workshop, sales, inventory</dd></div>
+      <div><dt>Sites</dt><dd>Daihatsu and BMW dealerships</dd></div>
+      <div><dt>Worked with</dt><dd>Business stakeholders</dd></div>
+    </dl>
+    <p class="note">The screens below are redrawn mockups with sample data.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Stock movement classification</h3>
+        <p>Spare parts that never sell tie up money and shelf space.</p>
+        <div class="tags"><span>Inventory</span><span>Automation</span><span>Business rules</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / parts / movement-analysis</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><h5>Parts movement · last 12 months</h5><span class="mbtn ghost">Export</span></div>
+            <div class="grid-3">
+              <div class="card-mini"><span class="sub">Fast moving</span><b>412</b></div>
+              <div class="card-mini"><span class="sub">Slow / non-moving</span><b>1,083</b></div>
+              <div class="card-mini"><span class="sub">Dead stock value</span><b>Rp 86M</b></div>
+            </div>
+            <div class="table-scroll"><table>
+              <thead><tr><th>Part no.</th><th>Description</th><th class="num">Sold</th><th>Class</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">15601-87703</td><td>Oil filter</td><td class="num">1,204</td><td><span class="pill ok">Fast</span></td></tr>
+                <tr><td class="mono">85222-BZ010</td><td>Wiper blade</td><td class="num">96</td><td><span class="pill info">Slow</span></td></tr>
+                <tr><td class="mono">67771-B2010</td><td>Door trim clip</td><td class="num">0</td><td><span class="pill warn">Non-moving</span></td></tr>
+                <tr><td class="mono">89341-B1030</td><td>Old-model sensor</td><td class="num">0</td><td><span class="pill bad">Dead</span></td></tr>
+              </tbody>
+            </table></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Appointments, reception and workshop</h3>
+        <p>I built ERP modules for the customer's path through a service visit:</p>
+        <div class="tags"><span>Workflow design</span><span>ERP modules</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / workshop / today</span></div>
+          <div class="mock-body">
+            <div class="flow">
+              <span class="step">Appointment</span><span class="arrow">→</span>
+              <span class="step">Reception</span><span class="arrow">→</span>
+              <span class="step">Workshop job</span><span class="arrow">→</span>
+              <span class="step">Invoice</span>
+            </div>
+            <table>
+              <thead><tr><th>Time</th><th>Vehicle</th><th>Service</th><th>Stage</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">08:30</td><td>D 1234 ABC</td><td>10,000 km service</td><td><span class="pill ok">In workshop</span></td></tr>
+                <tr><td class="mono">09:00</td><td>D 5678 XYZ</td><td>Brake check</td><td><span class="pill info">At reception</span></td></tr>
+                <tr><td class="mono">10:15</td><td>B 9012 KLM</td><td>AC repair</td><td><span class="pill warn">Booked</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>OTP verification for data protection</h3>
+        <p>As part of the company's work on Indonesia's Personal Data Protection law (UU PDP), I built
+          OTP verification, so a customer confirms with a one-time code sent to their phone.</p>
+        <div class="tags"><span>Compliance</span><span>OTP</span><span>Security</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / customers / verify</span></div>
+          <div class="mock-body">
+            <h5>Verify customer consent</h5>
+            <span class="sub">A 6-digit code was sent to +62 812-xxxx-1234</span>
+            <div class="grid-3">
+              <div class="field"><div class="input mono" style="text-align:center">4</div></div>
+              <div class="field"><div class="input mono" style="text-align:center">8</div></div>
+              <div class="field"><div class="input focus mono" style="text-align:center">_</div></div>
+            </div>
+            <div class="mock-row"><span class="sub">Resend in 0:42</span><span class="mbtn">Verify</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Reports that send themselves</h3>
+        <p>I automated report generation with scheduled background jobs that build the reports and
+          deliver them over FTP, so nobody has to put them together by hand.</p>
+        <div class="tags"><span>Scheduled jobs</span><span>FTP</span><span>Reporting</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / jobs / scheduled</span></div>
+          <div class="mock-body">
+            <table>
+              <thead><tr><th>Job</th><th>Schedule</th><th>Last run</th></tr></thead>
+              <tbody>
+                <tr><td>Daily workshop report</td><td class="mono">06:00 daily</td><td><span class="pill ok">Delivered</span></td></tr>
+                <tr><td>Parts movement report</td><td class="mono">Mon 07:00</td><td><span class="pill ok">Delivered</span></td></tr>
+                <tr><td>Sales summary</td><td class="mono">1st of month</td><td><span class="pill info">Scheduled</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="loyalty-platform.html">← Loyalty membership statuses</a>
+    <a href="daa-simulation.html">Next: Detect-and-avoid simulation →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=2"></script>
+</body>
+</html>

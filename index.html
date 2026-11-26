@@ -1,244 +1,375 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Software Engineer, Technology Product Builder, and Coding Educator.">
-  <title>M. Hamidy C. C. Al Haque | Portfolio</title>
-
-  <link rel="stylesheet" href="css/style.css">
+  <title>M. Hamidy C. C. Al Haque | Backend Engineer & Technical Product</title>
+  <meta name="description" content="Backend engineer (Python, Django, PostgreSQL) who builds ERP, POS and operations systems, and works with the business side to decide what to build. Based in Bandung, Indonesia.">
+  <meta property="og:title" content="M. Hamidy C. C. Al Haque | Backend Engineer & Technical Product">
+  <meta property="og:description" content="ERP, POS and operations systems in Python/Django, plus product and delivery work. Case studies inside.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2">
 </head>
 <body>
 
-  <!-- NAVIGATION -->
-  <header class="navbar">
+<header class="navbar">
+  <div class="wrap">
     <a href="#" class="logo">AlHaque<span>.</span></a>
-
-    <button class="menu-toggle" id="menuToggle"
-            aria-label="Toggle navigation" aria-expanded="false">
-      ☰
-    </button>
-
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav id="navMenu">
-      <a href="#about">About</a>
-      <a href="#careers">Career Tracks</a>
-      <a href="#projects">Projects</a>
-      <a href="#learning">Learning Lab</a>
-      <a href="#contact" class="nav-contact">Contact</a>
+      <a href="#work">Work</a>
+      <a href="#tracks">What I do</a>
+      <a href="#experience">Experience</a>
+      <a href="#code">Code</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <main>
+<main>
 
-    <!-- HERO -->
-    <section class="hero" id="about">
-      <p class="eyebrow">SOFTWARE ENGINEERING · PRODUCT · DATA</p>
-
-      <h1>
-        Building software.<br>
-        Solving problems.<br>
-        <span>Delivering ideas.</span>
-      </h1>
-
-      <p class="hero-description">
-        I'm a Computer Science graduate with an engineering
-        background, interested in building useful technology,
-        delivering digital products, and exploring data-driven solutions.
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Backend engineer · Technical product · Bandung, Indonesia</p>
+      <h1>I turn business processes into <em>working software.</em></h1>
+      <p class="lede">
+        Backend engineer for ERP, POS and operations systems (Python, Django, PostgreSQL),
+        who also works with the business side to decide what to build.
       </p>
-
-      <div class="hero-actions">
-        <a href="#projects" class="btn btn-primary">Explore Projects</a>
-        <a href="assets/cv/MHamidyCCAlHaque-Engineering.pdf"
-           class="btn btn-outline" target="_blank">
-          Download CV
-        </a>
-      </div>
-    </section>
-
-    <!-- CAREER TRACKS -->
-    <section class="section" id="careers">
-      <div class="section-heading">
-        <p class="eyebrow">WHAT I DO</p>
-        <h2>Career Tracks</h2>
-        <p>Explore my professional interests and capabilities.</p>
+      <div class="actions">
+        <a href="#work" class="btn btn-dark">See case studies</a>
+        <a href="assets/cv/MHamidyCCAlHaque-Engineer.pdf" class="btn" target="_blank" rel="noopener">CV · Engineering</a>
+        <a href="assets/cv/MHamidyCCAlHaque-Product.pdf" class="btn" target="_blank" rel="noopener">CV · Product &amp; Project</a>
       </div>
 
-      <div class="career-grid">
-
-        <article class="career-card">
-          <span>01</span>
-          <h3>Backend / Fullstack</h3>
-          <p>APIs, databases, architecture and web applications.</p>
-          <a href="#projects">Explore →</a>
-        </article>
-
-        <article class="career-card">
-          <span>02</span>
-          <h3>Mobile Development</h3>
-          <p>Flutter, mobile applications and user experiences.</p>
-          <a href="#projects">Explore →</a>
-        </article>
-
-        <article class="career-card">
-          <span>03</span>
-          <h3>Product Management</h3>
-          <p>Product strategy, requirements and prioritization.</p>
-          <a href="#projects">Explore →</a>
-        </article>
-
-        <article class="career-card">
-          <span>04</span>
-          <h3>PMO</h3>
-          <p>Project planning, monitoring and delivery.</p>
-          <a href="#projects">Explore →</a>
-        </article>
-
-        <article class="career-card">
-          <span>05</span>
-          <h3>Data & Machine Learning</h3>
-          <p>SQL, analytics, statistics and predictive modeling.</p>
-          <a href="#projects">Explore →</a>
-        </article>
-
+      <div class="stats">
+        <div class="stat"><b>6 yrs</b><span>building software since 2020</span></div>
+        <div class="stat"><b>3</b><span>production products I shipped code to at Stamps</span></div>
+        <div class="stat"><b>168</b><span>merged commits at Stamps, Apr–Jul 2026</span></div>
+        <div class="stat"><b>2 MSc</b><span>Computer Science, UGM &amp; NCU Taiwan</span></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- PROJECTS -->
-    <section class="section section-muted" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">SELECTED WORK</p>
-        <h2>Featured Projects</h2>
-        <p>Practical applications, research and product case studies.</p>
+  <!-- WORK -->
+  <section class="section section-alt" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Case studies</h2>
       </div>
 
-      <div class="filters">
+      <div class="filters" role="toolbar" aria-label="Filter case studies">
         <button class="filter active" data-filter="all">All</button>
         <button class="filter" data-filter="backend">Backend</button>
-        <button class="filter" data-filter="mobile">Mobile</button>
-        <button class="filter" data-filter="product">Product</button>
-        <button class="filter" data-filter="pmo">PMO</button>
-        <button class="filter" data-filter="data">Data</button>
+        <button class="filter" data-filter="product">Product &amp; BA</button>
+        <button class="filter" data-filter="pmo">Project delivery</button>
+        <button class="filter" data-filter="data">Data &amp; ML</button>
       </div>
 
       <div class="project-grid">
 
-        <article class="project-card" data-category="backend">
-          <div class="project-visual">ERP / POS</div>
-          <div class="project-content">
-            <p class="project-type">BACKEND ENGINEERING</p>
-            <h3>ERP & POS System</h3>
-            <p>Backend services, database design and business workflows.</p>
-            <div class="tags">
-              <span>Python</span><span>Django</span><span>PostgreSQL</span>
+        <!-- Ordering & POS -->
+        <a class="project-card" data-category="backend product" href="projects/ordering-platform.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / modifier groups</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Iced Latte · Modifier groups</h5><span class="mbtn">Save order</span></div>
+                <div class="drag">Milk choice <span class="sub">· required · 1</span></div>
+                <div class="drag lift">Sweetness level <span class="sub">· required · 1</span></div>
+                <div class="drag">Extra shot <span class="sub">· optional · 0–2</span></div>
+                <div class="drag">Toppings <span class="sub">· optional · 0–3</span></div>
+              </div>
             </div>
-            <a href="projects/erp-pos.html">View case study →</a>
           </div>
-        </article>
-
-        <article class="project-card" data-category="mobile">
-          <div class="project-visual">Household OS</div>
-          <div class="project-content">
-            <p class="project-type">MOBILE DEVELOPMENT</p>
-            <h3>Household OS</h3>
-            <p>Household finance, inventory and event management.</p>
-            <div class="tags">
-              <span>Flutter</span><span>Dart</span><span>SQLite</span>
-            </div>
-            <a href="projects/household-os.html">View case study →</a>
+          <div class="body">
+            <span class="kind">Stamps · Backend &amp; integrations</span>
+            <h3>F&amp;B ordering and POS platform</h3>
+            <p>Payment gateway webhooks, POS sync and catalog tools for a multi-store ordering system.</p>
+            <div class="tags"><span>Django</span><span>PostgreSQL</span><span>REST</span><span>Webhooks</span></div>
+            <span class="more">Read case study →</span>
           </div>
-        </article>
-
-        <article class="project-card" data-category="product">
-          <div class="project-visual">Product Design</div>
-          <div class="project-content">
-            <p class="project-type">PRODUCT MANAGEMENT</p>
-            <h3>Onboarding Redesign</h3>
-            <p>User journey, prioritization and product decisions.</p>
-            <div class="tags">
-              <span>Product Strategy</span><span>UX</span>
-            </div>
-            <a href="projects/onboarding.html">View case study →</a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="pmo">
-          <div class="project-visual">Project Monitor</div>
-          <div class="project-content">
-            <p class="project-type">PROJECT MANAGEMENT</p>
-            <h3>Project Monitoring</h3>
-            <p>Milestones, risks, resources and project reporting.</p>
-            <div class="tags">
-              <span>Planning</span><span>Risk</span><span>Reporting</span>
-            </div>
-            <a href="projects/project-monitoring.html">View case study →</a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="data">
-          <div class="project-visual">Financial Analytics</div>
-          <div class="project-content">
-            <p class="project-type">DATA ANALYTICS</p>
-            <h3>Financial Analysis</h3>
-            <p>Exploratory analysis, statistics and business insights.</p>
-            <div class="tags">
-              <span>Python</span><span>SQL</span><span>Pandas</span>
-            </div>
-            <a href="projects/financial-analysis.html">View case study →</a>
-          </div>
-        </article>
-
-        <article class="project-card" data-category="data">
-          <div class="project-visual">ML Research</div>
-          <div class="project-content">
-            <p class="project-type">MACHINE LEARNING</p>
-            <h3>Financial Distress Prediction</h3>
-            <p>Ensemble learning and financial risk prediction research.</p>
-            <div class="tags">
-              <span>Python</span><span>ML</span><span>Statistics</span>
-            </div>
-            <a href="projects/financial-prediction.html">View case study →</a>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- LEARNING LAB -->
-    <section class="section" id="learning">
-      <div class="learning-box">
-        <p class="eyebrow">EDUCATIONAL SIDE PROJECT</p>
-        <h2>Welcome to Learning Lab</h2>
-        <p>
-          Making programming fun through simple games,
-          creative experiments and interactive coding tutorials
-          for kids.
-        </p>
-        <a href="learning-lab/index.html" class="btn btn-primary">
-          Explore Learning Lab →
         </a>
+
+        <!-- Field sales portal -->
+        <a class="project-card" data-category="backend product" href="projects/field-sales-portal.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">portal / advance-payments / new</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Stock advance · Sales rep #SR-104</h5><span class="pill warn">Needs regional approval</span></div>
+                <div class="grid-3">
+                  <div class="card-mini"><span class="sub">Outstanding</span><b>Rp 1.2M</b></div>
+                  <div class="card-mini"><span class="sub">Paid this week</span><b>74%</b></div>
+                  <div class="card-mini"><span class="sub">Advance total</span><b>Rp 6.8M</b></div>
+                </div>
+                <div class="bar"><i style="width:74%"></i></div>
+                <div class="alert warn">The total is over this rep's advance limit, so it goes to the Head of Region for approval.</div>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">Stamps · FMCG distribution client</span>
+            <h3>Field sales &amp; distribution portal</h3>
+            <p>Stock advance approvals, sales bonuses and faster reports for an FMCG sales network.</p>
+            <div class="tags"><span>Django</span><span>Formsets</span><span>Background jobs</span><span>Sentry</span></div>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Loyalty -->
+        <a class="project-card" data-category="backend" href="projects/loyalty-platform.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">merchant / members / statuses</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Membership statuses</h5><span class="mbtn ghost">+ Add status</span></div>
+                <table>
+                  <thead><tr><th>Status</th><th>Earn bonus</th><th class="num">Members</th></tr></thead>
+                  <tbody>
+                    <tr><td><span class="pill info">Silver</span></td><td>+0%</td><td class="num">12,480</td></tr>
+                    <tr><td><span class="pill warn">Gold</span></td><td>+25%</td><td class="num">3,215</td></tr>
+                    <tr><td><span class="pill ok">Platinum</span></td><td>+50%</td><td class="num">640</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">Stamps · Loyalty &amp; CRM</span>
+            <h3>Loyalty membership statuses</h3>
+            <p>Membership statuses that drive bonuses, shipped with a data migration.</p>
+            <div class="tags"><span>Django</span><span>Migrations</span><span>Testing</span></div>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Dealership ERP -->
+        <a class="project-card" data-category="backend product pmo" href="projects/dealership-erp.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">erp / workshop / stock-movement</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Spare parts · movement class</h5><span class="sub">last 12 months</span></div>
+                <table>
+                  <thead><tr><th>Part</th><th class="num">Sold</th><th>Class</th></tr></thead>
+                  <tbody>
+                    <tr><td>Oil filter</td><td class="num">1,204</td><td><span class="pill ok">Fast moving</span></td></tr>
+                    <tr><td>Wiper blade</td><td class="num">96</td><td><span class="pill info">Slow moving</span></td></tr>
+                    <tr><td>Door trim clip</td><td class="num">0</td><td><span class="pill warn">Non-moving</span></td></tr>
+                    <tr><td>Old-model sensor</td><td class="num">0</td><td><span class="pill bad">Dead stock</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">Tunas Ridean · ERP</span>
+            <h3>Dealership workshop ERP</h3>
+            <p>Workshop flows, dead-stock detection, OTP consent and automated reports.</p>
+            <div class="tags"><span>ERP</span><span>Automation</span><span>UU PDP</span></div>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- DAA simulation -->
+        <a class="project-card" data-category="backend data" href="projects/daa-simulation.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">sim / batch-run / encounters</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Encounter batch #42</h5><span class="pill ok">Faster than real time</span></div>
+                <div class="grid-3">
+                  <div class="card-mini"><span class="sub">Encounters</span><b>5,000</b></div>
+                  <div class="card-mini"><span class="sub">Workers</span><b>32</b></div>
+                  <div class="card-mini"><span class="sub">Alerts raised</span><b>418</b></div>
+                </div>
+                <div class="bar"><i style="width:63%"></i></div>
+                <span class="sub">Running with tracker noise on · 3,150 / 5,000 done</span>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">Revolution Aerospace · Simulation</span>
+            <h3>Detect-and-avoid encounter simulation</h3>
+            <p>Thousands of near-miss encounters simulated in parallel, with voice alerts.</p>
+            <div class="tags"><span>Python</span><span>Parallel computing</span><span>APIs</span></div>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Thesis -->
+        <a class="project-card" data-category="data" href="projects/financial-distress.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">research / serial-combination / results</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Proposed vs stacking baseline</h5><span class="sub">362 Taiwanese companies</span></div>
+                <table>
+                  <thead><tr><th>Metric</th><th class="num">Baseline</th><th class="num">Proposed</th></tr></thead>
+                  <tbody>
+                    <tr><td>Accuracy</td><td class="num">73.73%</td><td class="num"><b>73.89%</b></td></tr>
+                    <tr><td>Type II error</td><td class="num">26.72%</td><td class="num"><b>25.96%</b></td></tr>
+                    <tr><td>Misclassification cost</td><td class="num">95.11</td><td class="num"><b>94.53</b></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">MSc thesis · UGM &amp; NCU Taiwan</span>
+            <h3>Financial distress prediction</h3>
+            <p>A classifier chain with GA-tuned thresholds that misses fewer distressed companies.</p>
+            <div class="tags"><span>Machine learning</span><span>Genetic algorithm</span><span>MATLAB</span></div>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- CONTACT -->
-    <section class="section contact" id="contact">
-      <p class="eyebrow">LET'S CONNECT</p>
-      <h2>Have an interesting opportunity?</h2>
-      <p>I'm open to engineering, product and data opportunities.</p>
-
-      <div class="contact-links">
-        <a href="mailto:mhcalhaque@gmail.com">Email</a>
-        <a href="https://linkedin.com/in/cc-alhaque">LinkedIn</a>
-        <a href="https://github.com/cakkamidi">GitHub</a>
+  <!-- TRACKS -->
+  <section class="section" id="tracks">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What I do</p>
+        <h2>Roles I'm looking for</h2>
+        
       </div>
-    </section>
+      <div class="tracks">
+        <article class="track">
+          <span class="num">01</span>
+          <h3>Backend / Fullstack</h3>
+          <span class="proof">Ordering platform, field sales portal, loyalty</span>
+        </article>
+        <article class="track">
+          <span class="num">02</span>
+          <h3>Product owner / BA</h3>
+          <span class="proof">Field sales portal, dealership ERP</span>
+        </article>
+        <article class="track">
+          <span class="num">03</span>
+          <h3>Project delivery</h3>
+          <span class="proof">Dealership ERP, UAV division lead at ITB</span>
+        </article>
+        <article class="track">
+          <span class="num">04</span>
+          <h3>Data &amp; ML</h3>
+          <span class="proof">Thesis, DAA simulation, image segmentation</span>
+        </article>
+      </div>
+    </div>
+  </section>
 
-  </main>
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I've worked</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="when">Apr 2026 – Jul 2026</span>
+          <h3>Software Developer <small>· Stamps</small></h3>
+          <a href="projects/ordering-platform.html">Case studies →</a>
+        </div>
+        <div class="tl-item">
+          <span class="when">Feb 2026 – Jul 2026</span>
+          <h3>Part-time Lecturer, Computer Science <small>· Cakrawala University</small></h3>
+        </div>
+        <div class="tl-item">
+          <span class="when">Oct 2025 – Mar 2026</span>
+          <h3>Software Engineer (ML/CV) <small>· Revolution Aerospace</small></h3>
+          <a href="projects/daa-simulation.html">Case study →</a>
+        </div>
+        <div class="tl-item">
+          <span class="when">Jan 2025 – Jul 2025</span>
+          <h3>System Engineer <small>· Tunas Ridean</small></h3>
+          <a href="projects/dealership-erp.html">Case study →</a>
+        </div>
+        <div class="tl-item">
+          <span class="when">Sep 2022 – Mar 2024</span>
+          <h3>Software Engineer <small>· Paperplane.id</small></h3>
+        </div>
+        <div class="tl-item">
+          <span class="when">Sep 2022 – Jul 2024</span>
+          <h3>MSc Computer Science <small>· Universitas Gadjah Mada &amp; National Central University (dual degree)</small></h3>
+          <a href="projects/financial-distress.html">Thesis →</a>
+        </div>
+        <div class="tl-item">
+          <span class="when">Aug 2020 – Jan 2022</span>
+          <h3>Drone System Engineer <small>· SAS Aero Sishan</small></h3>
+        </div>
+        <div class="tl-item">
+          <span class="when">2014 – 2020</span>
+          <h3>BSc Aerospace Engineering <small>· Institut Teknologi Bandung</small></h3>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    <p>© <span id="year"></span> M. Hamidy C. C. Al Haque. Built with curiosity.</p>
-  </footer>
+  <!-- CODE -->
+  <section class="section" id="code">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Public code</p>
+        <h2>Smaller things you can read</h2>
+      </div>
+      <div class="repo-grid">
+        <div class="repo">
+          <h4>user-notes-api</h4>
+          <p>Security review and fixes of an Express API, with 15 tests.</p>
+          <div class="tags"><span>TypeScript</span><span>Express</span><span>Vitest</span></div>
+          <a href="https://github.com/cakkamidi/user-notes-api" target="_blank" rel="noopener">View repo →</a>
+        </div>
+        <div class="repo">
+          <h4>weather-forecast-api</h4>
+          <p>Layered weather service with caching.</p>
+          <div class="tags"><span>Node.js</span><span>TypeScript</span><span>Caching</span></div>
+          <a href="https://github.com/cakkamidi/weather-forecast-api" target="_blank" rel="noopener">View repo →</a>
+        </div>
+        <div class="repo">
+          <h4>cheapest-flight-problem</h4>
+          <p>Cheapest route within K stops (Bellman-Ford), tested.</p>
+          <div class="tags"><span>Python</span><span>Algorithms</span><span>pytest</span></div>
+          <a href="https://github.com/cakkamidi/cheapest-flight-problem" target="_blank" rel="noopener">View repo →</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <script src="js/main.js"></script>
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">Let's talk</p>
+          <h2>Hiring for backend, product or delivery?</h2>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:mhcalhaque@gmail.com"><span>Email</span><span>→</span></a>
+          <a href="https://linkedin.com/in/cc-alhaque" target="_blank" rel="noopener"><span>LinkedIn</span><span>→</span></a>
+          <a href="https://github.com/cakkamidi" target="_blank" rel="noopener"><span>GitHub</span><span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> M. Hamidy C. C. Al Haque</span>
+    <span>Mockups are redrawn with sample data. No company code or data is shown.</span>
+  </div>
+</footer>
+
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

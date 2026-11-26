@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F&amp;B Ordering &amp; POS Platform | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: backend work on a multi-store F&B ordering and POS platform at Stamps. Catalog tooling, payment gateway webhooks, Oracle Simphony sync and delivery workflows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">Stamps · Apr–Jul 2026 · Backend developer</p>
+    <h1>F&amp;B ordering and POS platform</h1>
+    <p class="lede">
+      A multi-store F&amp;B ordering system: catalog, per-store inventory, payments, POS sync and deliveries. I worked on its Django backend and backoffice.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Backend developer</dd></div>
+      <div><dt>Stack</dt><dd>Python 3.11, Django, PostgreSQL, REST</dd></div>
+      <div><dt>My commits</dt><dd>56 merged, +1.9k / −0.3k lines</dd></div>
+      <div><dt>Worked with</dt><dd>Product, QA, operations</dd></div>
+    </dl>
+    <p class="note">The screens below are redrawn mockups with sample data. The real code, data and UI belong to Stamps and are private.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Payment gateway integration: Revenue Monster</h3>
+        <p>I started the integration with Revenue Monster, a Malaysian payment gateway, and carried
+          it from order creation to confirmed payment.</p>
+        <ul>
+          <li>Creating gateway orders from the cart, including items with modifiers</li>
+          <li>Registering webhooks for each merchant</li>
+          <li>A webhook endpoint that updates order and payment state</li>
+        </ul>
+        <div class="tags"><span>Webhooks</span><span>Payments</span><span>API client</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">payment flow · sample order #A-2291</span></div>
+          <div class="mock-body">
+            <div class="flow">
+              <span class="step">Cart</span><span class="arrow">→</span>
+              <span class="step">Create gateway order</span><span class="arrow">→</span>
+              <span class="step">Customer pays</span><span class="arrow">→</span>
+              <span class="step">Webhook</span><span class="arrow">→</span>
+              <span class="step">Order = Paid</span>
+            </div>
+            <table>
+              <thead><tr><th>Time</th><th>Event</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">10:41:02</td><td>order.created</td><td><span class="pill info">Pending</span></td></tr>
+                <tr><td class="mono">10:41:37</td><td>webhook: payment.success</td><td><span class="pill ok">Paid</span></td></tr>
+                <tr><td class="mono">10:41:37</td><td>kitchen ticket sent</td><td><span class="pill ok">OK</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Catalog tools for operations</h3>
+        <p>Tools that let operations change a large catalog safely:</p>
+        <ul>
+          <li>Drag-to-reorder modifier groups on a product</li>
+          <li>A variant-group importer that can clear existing relations first, and logs what changed</li>
+          <li>Paginated config sets with modifier, type and active fields</li>
+        </ul>
+        <div class="tags"><span>Django admin</span><span>Import/export</span><span>Validation</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / iced-latte / modifier-groups</span></div>
+          <div class="mock-layout">
+            <div class="mock-side"><span>Products</span><span class="on">Modifier groups</span><span>Variant groups</span><span>Config sets</span><span>Inventory</span></div>
+            <div class="mock-body">
+              <div class="mock-row"><h5>Iced Latte</h5><span class="mbtn">Save order</span></div>
+              <span class="sub">Drag to change the order customers see</span>
+              <div class="drag">1 · Milk choice <span class="sub">required · pick 1</span></div>
+              <div class="drag lift">2 · Sweetness level <span class="sub">required · pick 1</span></div>
+              <div class="drag">3 · Extra shot <span class="sub">optional · 0–2</span></div>
+              <div class="drag">4 · Toppings <span class="sub">optional · 0–3</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Price change confirmation</h3>
+        <p>Added a confirm step that shows the price range before a bulk edit across stores is saved.</p>
+        <div class="tags"><span>UX safeguard</span><span>Inventory</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / inventory / bulk-update</span></div>
+          <div class="mock-body">
+            <h5>Confirm price update</h5>
+            <div class="alert warn">You're about to change prices for 3 variants in 14 stores.</div>
+            <table>
+              <thead><tr><th>Variant</th><th class="num">Current</th><th class="num">New</th></tr></thead>
+              <tbody>
+                <tr><td>Iced Latte · Regular</td><td class="num">Rp 28,000–30,000</td><td class="num">Rp 32,000</td></tr>
+                <tr><td>Iced Latte · Large</td><td class="num">Rp 34,000</td><td class="num">Rp 38,000</td></tr>
+                <tr><td>Hot Latte · Regular</td><td class="num">Rp 26,000</td><td class="num">Rp 29,000</td></tr>
+              </tbody>
+            </table>
+            <div class="mock-row"><span class="mbtn ghost">Back</span><span class="mbtn">Confirm &amp; apply</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Deliveries between outlets</h3>
+        <p>Delivery emails with origin and destination, units on items and returns, and clearer error messages.</p>
+        <div class="tags"><span>Email templates</span><span>Logistics</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">email · material delivery</span></div>
+          <div class="mock-body">
+            <h5>Delivery DLV-0815 is on its way</h5>
+            <div class="grid-2">
+              <div class="card-mini"><span class="sub">From</span><b style="font-size:14px">Central Kitchen</b></div>
+              <div class="card-mini"><span class="sub">To</span><b style="font-size:14px">Outlet Dago</b></div>
+            </div>
+            <table>
+              <thead><tr><th>Item</th><th class="num">Qty</th><th>Unit</th></tr></thead>
+              <tbody>
+                <tr><td>Fresh milk</td><td class="num">24</td><td>litre</td></tr>
+                <tr><td>Espresso beans</td><td class="num">5</td><td>kg</td></tr>
+                <tr><td>Cups 16oz</td><td class="num">10</td><td>pack</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Oracle Simphony POS sync</h3>
+        <p>Logging for token refreshes, out-of-stock changes and bulk imports, so failed syncs can be traced.</p>
+        <div class="tags"><span>POS integration</span><span>Observability</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">logs · simphony sync</span></div>
+          <div class="mock-body mono" style="font-size:11.5px">
+            <span>10:02:11 INFO  token refreshed · store=DAGO-01 · expires_in=3600</span>
+            <span>10:05:40 INFO  item out of stock · sku=LAT-ICE-L · actor=ops.rina</span>
+            <span>10:06:02 INFO  bulk import · 128 products · by=ops.rina · ok</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="../index.html#work">← All case studies</a>
+    <a href="field-sales-portal.html">Next: Field sales &amp; distribution portal →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=2"></script>
+</body>
+</html>

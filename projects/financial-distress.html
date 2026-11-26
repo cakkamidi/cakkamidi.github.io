@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Financial Distress Prediction | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="MSc thesis: an adaptive serial combination model with genetic-algorithm-tuned thresholds for financial distress prediction on 362 Taiwanese companies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">MSc thesis · Universitas Gadjah Mada &amp; National Central University · 2024</p>
+    <h1>Financial distress prediction with a GA-tuned serial combination</h1>
+    <p class="lede">
+      A chain of classifiers, each looking at different financial features, with decision thresholds tuned by a genetic algorithm.
+    </p>
+    <dl class="meta">
+      <div><dt>Data</dt><dd>362 Taiwanese companies</dd></div>
+      <div><dt>Method</dt><dd>Serial combination + genetic algorithm</dd></div>
+      <div><dt>Tools</dt><dd>MATLAB</dd></div>
+      <div><dt>Degree</dt><dd>MSc CS, dual degree (UGM 3.82, NCU 94.4)</dd></div>
+    </dl>
+  </section>
+
+  <section class="cs-section">
+    <h2>The idea</h2>
+    <div class="feature">
+      <div class="feature-text">
+        <p>Long-term financial ratios leave a "gray area" where healthy and distressed companies look alike. A serial chain decides the clear cases first and passes only the unsure ones to the next model, which uses different features. Earlier studies hadn't tried this.</p>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">model architecture</span></div>
+          <div class="mock-body">
+            <div class="flow">
+              <span class="step">Company</span><span class="arrow">→</span>
+              <span class="step">Model 1 · long-term ratios (logistic regression)</span>
+            </div>
+            <div class="flow">
+              <span class="pill ok">p &lt; t₁ → healthy</span>
+              <span class="pill bad">p &gt; t₂ → distress</span>
+              <span class="pill warn">t₁ ≤ p ≤ t₂ → pass on</span>
+            </div>
+            <div class="flow">
+              <span class="arrow">↳</span><span class="step">Model 2 · short-term ratios (logistic regression)</span><span class="arrow">→</span>
+              <span class="step">Model 3 · Beneish M-score (KNN)</span><span class="arrow">→</span>
+              <span class="step">Final · averaged probability</span>
+            </div>
+            <div class="alert ok">A genetic algorithm searches the thresholds t₁, t₂ for each stage to minimise misclassification cost.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-section">
+    <h2>Results</h2>
+    <div class="prose">
+      <p>Compared with the stacking ensemble baseline on the same data:</p>
+    </div>
+    <div class="table-scroll" style="max-width:640px">
+      <table class="results-table">
+        <thead><tr><th>Metric</th><th>Stacking baseline</th><th>Proposed model</th></tr></thead>
+        <tbody>
+          <tr><td>Accuracy</td><td>73.73%</td><td class="win">73.89%</td></tr>
+          <tr><td>Type II error (distress missed)</td><td>26.72%</td><td class="win">25.96%</td></tr>
+          <tr><td>Type I error (healthy flagged)</td><td class="win">25.83%</td><td>26.27%</td></tr>
+          <tr><td>Misclassification cost</td><td>95.11</td><td class="win">94.53</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="prose" style="margin-top:18px">
+      <p>It misses fewer distressed companies, the costly mistake for investors, in exchange for slightly more false alarms. The tuned thresholds also show where each feature set stops being useful.</p>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="daa-simulation.html">← Detect-and-avoid simulation</a>
+    <a href="../index.html#work">All case studies →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=2"></script>
+</body>
+</html>

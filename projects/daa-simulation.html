@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detect-and-Avoid Encounter Simulation | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: faster-than-real-time encounter simulation, tracker uncertainty and voice alerting for detect-and-avoid research at Revolution Aerospace.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=2">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo">AlHaque<span>.</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">Revolution Aerospace · Oct 2025 – Mar 2026 · Software engineer (ML/CV)</p>
+    <h1>Detect-and-avoid encounter simulation</h1>
+    <p class="lede">
+      Tools to test an uncrewed aircraft's detect-and-avoid system against thousands of near-misses, faster than real time.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Software engineer (ML/CV)</dd></div>
+      <div><dt>Stack</dt><dd>Python, NASA DAIDALUS, batch processing</dd></div>
+      <div><dt>Scale</dt><dd>Thousands of encounters per run</dd></div>
+      <div><dt>Domain</dt><dd>Autonomous aviation research</dd></div>
+    </dl>
+    <p class="note">The screens below are redrawn mockups with sample numbers. Research data and code are private.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Faster-than-real-time encounter runs</h3>
+        <p>I parallelised an API-integrated DAA simulation so it could run thousands of recorded and
+          generated encounters in one batch, far faster than the minutes each encounter takes in real
+          life.</p>
+        <div class="tags"><span>Parallel computing</span><span>Simulation</span><span>Python</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">sim / batch / 42</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><h5>Encounter batch #42</h5><span class="pill ok">Running</span></div>
+            <div class="grid-3">
+              <div class="card-mini"><span class="sub">Encounters</span><b>5,000</b></div>
+              <div class="card-mini"><span class="sub">Parallel workers</span><b>32</b></div>
+              <div class="card-mini"><span class="sub">Alerts raised</span><b>418</b></div>
+            </div>
+            <div class="bar"><i style="width:63%"></i></div>
+            <table>
+              <thead><tr><th>Encounter</th><th class="num">Min. separation</th><th>Alert</th></tr></thead>
+              <tbody>
+                <tr><td class="mono">ENC-03149</td><td class="num">0.42 NM</td><td><span class="pill bad">Warning</span></td></tr>
+                <tr><td class="mono">ENC-03150</td><td class="num">1.85 NM</td><td><span class="pill ok">None</span></td></tr>
+                <tr><td class="mono">ENC-03151</td><td class="num">0.97 NM</td><td><span class="pill warn">Caution</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Tracker uncertainty in the loop</h3>
+        <p>Real sensors don't know exactly where the other aircraft is.</p>
+        <div class="tags"><span>Sensor modelling</span><span>Integration</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">sim / config / tracker</span></div>
+          <div class="mock-body">
+            <h5>Tracker model</h5>
+            <div class="grid-2">
+              <div class="field"><label>Position σ (horizontal)</label><div class="input">35 m</div></div>
+              <div class="field"><label>Velocity σ</label><div class="input">2.0 m/s</div></div>
+              <div class="field"><label>Update rate</label><div class="input">1 Hz</div></div>
+              <div class="field"><label>Inject into</label><div class="input focus">All intruders</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Guidance and voice alerts</h3>
+        <p>I designed and built a flight guidance interface that reads DAA guidance from the API and
+          presents it visually, along with spoken alerts such as traffic warnings and suggested
+          manoeuvres.</p>
+        <div class="tags"><span>Interface</span><span>Audio alerts</span><span>API</span></div>
+      </div>
+      <div>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">guidance display</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><h5>Traffic · 2 o'clock · 0.9 NM</h5><span class="pill bad">Warning</span></div>
+            <div class="alert warn">🔊 "Traffic, traffic. Turn left heading 300."</div>
+            <div class="grid-3">
+              <div class="card-mini"><span class="sub">Suggested heading</span><b>300°</b></div>
+              <div class="card-mini"><span class="sub">Time to closest</span><b>38 s</b></div>
+              <div class="card-mini"><span class="sub">Vertical</span><b>−150 ft</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="dealership-erp.html">← Dealership workshop ERP</a>
+    <a href="financial-distress.html">Next: Financial distress prediction →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=2"></script>
+</body>
+</html>
