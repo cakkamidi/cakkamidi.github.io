@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=10">
+  <link rel="stylesheet" href="../css/style.css?v=11">
 </head>
 <body>
 
@@ -79,11 +79,22 @@
       </div>
       <div>
         <div class="mock m-blue">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">phone page</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">Job Tracker · phone page</span></div>
           <div class="mock-body">
-            <div class="mock-row"><h5>Backend Engineer · Bandung</h5><span class="pill ok">Fit 86</span></div>
-            <span class="sub">Rp 12–16M · Hybrid · posted 2 days ago</span>
-            <div class="mock-row"><span class="mbtn ghost">Skip</span><span class="mbtn ghost">Open ad</span><span class="mbtn">Shortlist</span></div>
+            <div class="mock-row ptabs" style="justify-content:flex-start;gap:6px;flex-wrap:wrap">
+              <span class="pill ptab" data-t="Replies">Replies <b>1</b></span>
+              <span class="pill info ptab on" data-t="Inbox">Inbox <b>2</b></span>
+              <span class="pill ptab" data-t="Shortlisted">Shortlisted <b>0</b></span>
+              <span class="pill ptab" data-t="Tailored">Tailored <b>1</b></span>
+              <span class="pill ptab" data-t="Applied">Applied <b>0</b></span>
+              <span class="pill ptab" data-t="Interview">Interview <b>0</b></span>
+            </div>
+            <div class="ppanel" data-t="Inbox"><div class="card-mini jcard"><div class="mock-row"><b style="font-size:13px">Backend Engineer · Bandung</b></div><span class="sub">Fit 86 · Rp 12–16 jt · Hybrid · 2 days ago</span><div class="mock-row" style="justify-content:flex-start;gap:6px;margin-top:6px"><span class="mbtn" data-to="Shortlisted">Shortlist</span><span class="mbtn ghost" data-to="Skipped">Skip</span><span class="mbtn ghost">Open ad</span></div></div><div class="card-mini jcard"><div class="mock-row"><b style="font-size:13px">Product Owner · Jakarta</b></div><span class="sub">Fit 78 · salary not listed · Onsite</span><div class="mock-row" style="justify-content:flex-start;gap:6px;margin-top:6px"><span class="mbtn" data-to="Shortlisted">Shortlist</span><span class="mbtn ghost" data-to="Skipped">Skip</span><span class="mbtn ghost">Open ad</span></div></div></div>
+            <div class="ppanel" data-t="Shortlisted" hidden><span class="sub empty">Nothing here yet.</span></div>
+            <div class="ppanel" data-t="Tailored" hidden><div class="card-mini jcard"><div class="mock-row"><b style="font-size:13px">Python Developer · Remote</b></div><span class="sub">Fit 81 · CV PDF ready in "Ready to send"</span><div class="mock-row" style="justify-content:flex-start;gap:6px;margin-top:6px"><span class="mbtn ghost">Copy letter</span><span class="mbtn ghost">Copy answers</span><span class="mbtn" data-to="Applied">Applied ✓</span></div></div></div>
+            <div class="ppanel" data-t="Applied" hidden><span class="sub empty">Nothing here yet.</span></div>
+            <div class="ppanel" data-t="Interview" hidden><span class="sub empty">Nothing here yet.</span></div>
+            <div class="ppanel" data-t="Replies" hidden><div class="card-mini jcard"><div class="mock-row"><b style="font-size:13px">Reply from recruiter · Data Engineer</b><span class="pill ok">Interview?</span></div><span class="sub">"We would like to invite you to an interview…"</span><div class="mock-row" style="justify-content:flex-start;gap:6px;margin-top:6px"><span class="mbtn" data-to="Interview">Confirm Interview</span><span class="mbtn ghost" data-to="Dismissed">Dismiss</span></div></div></div>
           </div>
           <div class="insight">Reviewing a job takes one tap on the phone.</div>
         </div>
@@ -115,6 +126,6 @@
 </main>
 
 <script src="../js/main.js?v=6"></script>
-<script src="../js/i18n.js?v=3"></script>
+<script src="../js/i18n.js?v=4"></script>
 </body>
 </html>

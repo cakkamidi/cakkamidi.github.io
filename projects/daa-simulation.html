@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=10">
+  <link rel="stylesheet" href="../css/style.css?v=11">
 </head>
 <body>
 
@@ -49,22 +49,22 @@
       </div>
       <div>
         <div class="mock m-sky">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">sim / batch / 42</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">sim / batch / 42 · encounter_min_summary.csv</span></div>
           <div class="mock-body">
-            <div class="mock-row"><h5>Encounter batch #42</h5><span class="pill ok">Running</span></div>
+            <div class="mock-row"><h5>Encounter batch #42</h5><span class="pill info">Ready</span></div>
             <div class="grid-3">
               <div class="card-mini"><span class="sub">Encounters</span><b>5,000</b></div>
               <div class="card-mini"><span class="sub">Parallel workers</span><b>32</b></div>
-              <div class="card-mini"><span class="sub">Alerts raised</span><b>418</b></div>
+              <div class="card-mini"><span class="sub">Loss of well-clear</span><b>418</b></div>
             </div>
-            <div class="bar"><i style="width:63%"></i></div>
-            <div class="chart-wrap"><span class="sub">Alerts by minimum separation</span><div class="chart"><span style="--h:32%" data-v="64" data-l="&lt;0.5 NM"></span><span style="--h:75%" data-v="152" data-l="0.5–1 NM"></span><span style="--h:100%" data-v="202" data-l="1–2 NM"></span><span class="dim" style="--h:8%" data-v="0" data-l="&gt;2 NM"></span></div></div>
+            <div class="bar"><i style="width:0%"></i></div>
+            <span class="sub">Click the bar to run · 0 / 5,000 done</span>
             <table>
-              <thead><tr><th>Encounter</th><th class="num">Min. separation</th><th>Alert</th></tr></thead>
+              <thead><tr><th>encounter_id</th><th class="num">min HMD (m)</th><th class="num">min VMD (m)</th><th>Alert</th></tr></thead>
               <tbody>
-                <tr><td class="mono">ENC-03149</td><td class="num">0.42 NM</td><td><span class="pill bad">Warning</span></td></tr>
-                <tr><td class="mono">ENC-03150</td><td class="num">1.85 NM</td><td><span class="pill ok">None</span></td></tr>
-                <tr><td class="mono">ENC-03151</td><td class="num">0.97 NM</td><td><span class="pill warn">Caution</span></td></tr>
+                <tr><td class="mono">1049</td><td class="num">0.0</td><td class="num">667.3</td><td><span class="pill bad">Warning</span></td></tr>
+                <tr><td class="mono">1050</td><td class="num">3,412.8</td><td class="num">152.4</td><td><span class="pill ok">None</span></td></tr>
+                <tr><td class="mono">1051</td><td class="num">905.6</td><td class="num">91.2</td><td><span class="pill warn">Caution</span></td></tr>
               </tbody>
             </table>
           </div>
@@ -106,15 +106,23 @@
       </div>
       <div>
         <div class="mock m-sky">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">guidance display</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">DAA GCS · guidance</span></div>
           <div class="mock-body">
-            <div class="mock-row"><h5>Traffic · 2 o'clock · 0.9 NM</h5><span class="pill bad">Warning</span></div>
-            <div class="alert warn">🔊 "Traffic, traffic. Turn left heading 300."</div>
             <div class="grid-3">
-              <div class="card-mini"><span class="sub">Suggested heading</span><b>300°</b></div>
-              <div class="card-mini"><span class="sub">Time to closest</span><b>38 s</b></div>
-              <div class="card-mini"><span class="sub">Vertical</span><b>−150 ft</b></div>
+              <div class="card-mini"><span class="sub">Hdg.</span><b>045°</b></div>
+              <div class="card-mini"><span class="sub">GSpd.</span><b>62 kt</b></div>
+              <div class="card-mini"><span class="sub">Alt.</span><b>1,200 ft</b></div>
             </div>
+            <span class="sub">Track guidance bands</span>
+            <div class="bands" style="display:flex;height:14px;border-radius:7px;overflow:hidden">
+              <i style="flex:30;background:#22c55e"></i><i style="flex:15;background:#f59e0b"></i><i style="flex:20;background:#ef4444"></i><i style="flex:35;background:#22c55e"></i>
+            </div>
+            <table>
+              <thead><tr><th>Track ID</th><th>Rel. Heading</th><th class="num">Distance</th><th class="num">Vertical Rate</th></tr></thead>
+              <tbody><tr><td class="mono">INT-1</td><td>2 o'clock</td><td class="num">1,650 m</td><td class="num">−150 fpm</td></tr></tbody>
+            </table>
+            <div class="alert warn"><b>Resolution Instructions:</b> turn left to heading 300°</div>
+            <div class="mock-row"><span class="sub">Time to closest approach: 38 s</span><span class="mbtn">🔊 Play alert</span></div>
           </div>
           <div class="insight">Guidance is shown and spoken, so the alert reaches the pilot even when they're looking away.</div>
           </div>
@@ -129,6 +137,6 @@
 </main>
 
 <script src="../js/main.js?v=6"></script>
-<script src="../js/i18n.js?v=3"></script>
+<script src="../js/i18n.js?v=4"></script>
 </body>
 </html>
