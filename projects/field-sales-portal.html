@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=9">
+  <link rel="stylesheet" href="../css/style.css?v=10">
 </head>
 <body>
 
@@ -41,36 +41,37 @@
 
     <div class="feature">
       <div class="feature-text">
-        <h3>Stock advance approvals</h3>
+        <h3>Stock advances and purchase orders</h3>
         <ul>
           <li>Advances with a zero total are approved automatically, so reps aren't left waiting</li>
           <li>Fixed submitting after a form was cleared, and disabled double-submits</li>
-          <li>Validation when an advance changes sales center</li>
+          <li>A confirm step before a purchase order is closed</li>
         </ul>
         <div class="tags"><span>Business rules</span><span>Validation</span><span>Permissions</span></div>
       </div>
       <div>
         <div class="mock m-green">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">portal / advances / new</span></div>
-          <div class="mock-body">
-            <div class="mock-row"><h5>New stock advance · SR-104 · Center Cimahi</h5><span class="pill warn">Regional approval</span></div>
-            <div class="grid-3">
-              <div class="card-mini"><span class="sub">Owed to center</span><b>Rp 1.2M</b></div>
-              <div class="card-mini"><span class="sub">Rep limit</span><b>Rp 5.0M</b></div>
-              <div class="card-mini"><span class="sub">This advance</span><b>Rp 6.8M</b></div>
-            </div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / purchase-orders / PO-3381</span></div>
+          <div class="mock-body" style="position:relative">
+            <div class="mock-row"><h5>Purchase Order · Center Cimahi</h5><span class="pill warn">Draft</span></div>
             <div class="table-scroll"><table>
-              <thead><tr><th>Product</th><th class="num">Qty</th><th class="num">Value</th></tr></thead>
+              <thead><tr><th>Produk</th><th class="num">Qty</th></tr></thead>
               <tbody>
-                <tr><td>Yogurt drink 200ml</td><td class="num">120</td><td class="num">Rp 3,600,000</td></tr>
-                <tr><td>Fresh milk 250ml</td><td class="num">80</td><td class="num">Rp 2,400,000</td></tr>
-                <tr><td>Cheese slice pack</td><td class="num">16</td><td class="num">Rp 800,000</td></tr>
+                <tr><td>Yogurt drink 200ml</td><td class="num"><span class="qty"><b class="qbtn">−</b><span>120</span><b class="qbtn">+</b></span></td></tr>
+                <tr><td>Susu segar 250ml</td><td class="num"><span class="qty"><b class="qbtn">−</b><span>80</span><b class="qbtn">+</b></span></td></tr>
+                <tr><td>Keju slice</td><td class="num"><span class="qty"><b class="qbtn">−</b><span>16</span><b class="qbtn">+</b></span></td></tr>
               </tbody>
             </table></div>
-            <div class="alert warn">This advance is over the rep's limit, so it goes to the regional head for approval.</div>
-            <div class="mock-row"><span class="mbtn ghost">Save draft</span><span class="mbtn">Submit for approval</span></div>
+            <div class="mock-row"><span class="sub">Empty quantity counts as 0, not an error</span><span class="mbtn">Simpan</span></div>
+            <div class="modal-mock" hidden>
+              <div class="modal-card">
+                <h5>Konfirmasi PO</h5>
+                <span class="sub">Apakah anda yakin untuk menyelesaikan PO ini?</span>
+                <div class="mock-row"><span class="mbtn ghost">Cek Lagi</span><span class="mbtn">Ya</span></div>
+              </div>
+            </div>
           </div>
-          <div class="insight">Zero-total advances approve themselves. Anything over a rep's limit goes to the regional head.</div>
+          <div class="insight">A purchase order is only closed after a second "Yes", and empty quantities no longer crash it.</div>
           </div>
       </div>
     </div>
@@ -89,20 +90,29 @@
       </div>
       <div>
         <div class="mock m-green">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / payouts / PO-3381 / bonus</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / bonuses / compensations / new</span></div>
           <div class="mock-body">
-            <h5>Compensation bonus per product</h5>
+            <h5>Tambah Kompensasi</h5>
+            <div class="grid-3">
+              <div class="field"><label>Judul</label><div class="input">Kompensasi Juni</div></div>
+              <div class="field"><label>Center</label><div class="input">Cimahi</div></div>
+              <div class="field"><label>Tanggal berlaku</label><div class="input">01–30 Jun 2026</div></div>
+            </div>
             <div class="table-scroll"><table>
-              <thead><tr><th></th><th>Product</th><th>Min. level</th><th class="num">Bonus</th></tr></thead>
+              <thead><tr><th></th><th>Produk</th><th class="num">Bonus (Rp)</th></tr></thead>
               <tbody>
-                <tr><td>☑</td><td>Yogurt drink 200ml</td><td>Level 2</td><td class="num">Rp 150 / unit</td></tr>
-                <tr><td>☑</td><td>Fresh milk 250ml</td><td>Level 1</td><td class="num">Rp 100 / unit</td></tr>
-                <tr><td>☐</td><td>Cheese slice pack</td><td>Level 3</td><td class="num">—</td></tr>
+                <tr><td>☑</td><td>Yogurt drink 200ml</td><td class="num"><span class="input" style="display:inline-block;min-width:70px">150</span></td></tr>
+                <tr><td>☑</td><td>Susu segar 250ml</td><td class="num"><span class="input" style="display:inline-block;min-width:70px">100</span></td></tr>
+                <tr><td>☐</td><td>Keju slice</td><td class="num"><span class="input" style="display:inline-block;min-width:70px">0</span></td></tr>
               </tbody>
             </table></div>
-            <div class="mock-row"><span class="sub">2 of 3 products selected</span><span class="mbtn">Save bonuses</span></div>
+            <div class="grid-2">
+              <div class="field"><label>Minimum Penjualan YS</label><div class="input">40</div></div>
+              <div class="field"><label>Potongan Kompensasi</label><div class="input">Rp 25.000</div></div>
+            </div>
+            <div class="mock-row"><span class="sub">2 of 3 products selected</span><span class="mbtn">Simpan bonus</span></div>
           </div>
-          <div class="insight">Bonuses are set per product, and only the rows that are ticked get saved.</div>
+          <div class="insight">Only ticked products are saved, and picking the same product twice is rejected.</div>
           </div>
       </div>
     </div>
@@ -121,20 +131,21 @@
       </div>
       <div>
         <div class="mock m-green">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / reports / customers</span></div>
-          <div class="mock-body">
-            <div class="mock-row"><h5>Customer report</h5><span class="mbtn ghost">Export (runs in background)</span></div>
-            <div class="table-scroll"><table>
-              <thead><tr><th>Customer</th><th>Center</th><th class="num">Distance</th><th class="num">Orders (30d)</th></tr></thead>
-              <tbody>
-                <tr><td>Toko Sari Rasa</td><td>Cimahi</td><td class="num">1.8 km</td><td class="num">14</td></tr>
-                <tr><td>Warung Bu Ani</td><td>Cimahi</td><td class="num">3.2 km</td><td class="num">9</td></tr>
-                <tr><td>Kantin SMPN 5</td><td>Lembang</td><td class="num">—</td><td class="num">6</td></tr>
-              </tbody>
-            </table></div>
-            <span class="sub">Missing locations show "—" instead of breaking the report</span>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / reports / summary-bonus</span></div>
+          <div class="mock-layout">
+            <div class="mock-side"><span>Raw Data Penjualan</span><span>Raw Data PDM</span><span>Raw Data Absensi</span><span>Master Customer</span><span>Raw Data Kompensasi</span><span class="on">Report Summary Bonus</span></div>
+            <div class="mock-body">
+              <h5>Summary Bonus Report</h5>
+              <div class="mock-row"><div class="field" style="flex:1"><label>Bulan</label><div class="input">Juni 2026</div></div><span class="mbtn">Buat laporan</span></div>
+              <table class="jobs">
+                <thead><tr><th>Laporan</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td class="mono">summary_bonus_5_2026.csv</td><td><span class="pill ok">Siap ↓</span></td></tr>
+                </tbody>
+              </table>
+            </div>
           </div>
-          <div class="insight">Related rows are fetched in bulk, and large exports run in the background.</div>
+          <div class="insight">Big reports are built by a background job; the page answers at once.</div>
           </div>
       </div>
     </div>
@@ -178,6 +189,6 @@
 </main>
 
 <script src="../js/main.js?v=6"></script>
-<script src="../js/i18n.js?v=2"></script>
+<script src="../js/i18n.js?v=3"></script>
 </body>
 </html>

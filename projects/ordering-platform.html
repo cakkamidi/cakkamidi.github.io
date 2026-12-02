@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=9">
+  <link rel="stylesheet" href="../css/style.css?v=10">
 </head>
 <body>
 
@@ -89,16 +89,16 @@
       </div>
       <div>
         <div class="mock m-orange">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / iced-latte / modifier-groups</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog-previews / iced-latte</span></div>
           <div class="mock-layout">
-            <div class="mock-side"><span>Products</span><span class="on">Modifier groups</span><span>Variant groups</span><span>Config sets</span><span>Inventory</span></div>
+            <div class="mock-side"><span>Catalog previews</span><span class="on">Iced Latte</span><span>Config sets</span><span>Variant groups</span><span>Inventories</span></div>
             <div class="mock-body">
-              <div class="mock-row"><h5>Iced Latte</h5><span class="mbtn">Save order</span></div>
-              <span class="sub">Drag to change the order customers see</span>
-              <div class="drag">1 · Milk choice <span class="sub">required · pick 1</span></div>
-              <div class="drag lift">2 · Sweetness level <span class="sub">required · pick 1</span></div>
-              <div class="drag">3 · Extra shot <span class="sub">optional · 0–2</span></div>
-              <div class="drag">4 · Toppings <span class="sub">optional · 0–3</span></div>
+              <div class="mock-row"><h5>Iced Latte · Modifier groups</h5><span class="mbtn">Save order</span></div>
+              <span class="sub">Drag to set the order customers see in the app</span>
+              <div class="drag">1 · Milk choice <span class="sub">MG-MILK · 3 modifiers</span></div>
+              <div class="drag">2 · Sweetness level <span class="sub">MG-SWEET · 4 modifiers</span></div>
+              <div class="drag">3 · Extra shot <span class="sub">MG-SHOT · 2 modifiers</span></div>
+              <div class="drag">4 · Toppings <span class="sub">MG-TOP · 5 modifiers</span></div>
             </div>
           </div>
           <div class="insight">The order set here is the order customers see in the app, so ops can change menus without a developer.</div>
@@ -114,19 +114,25 @@
       </div>
       <div>
         <div class="mock m-orange">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / inventory / bulk-update</span></div>
-          <div class="mock-body">
-            <h5>Confirm price update</h5>
-            <div class="alert warn">You're about to change prices for 3 variants in 14 stores.</div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / inventories / outlet-dago / edit</span></div>
+          <div class="mock-body" style="position:relative">
+            <h5>Edit inventory · Outlet Dago</h5>
             <table>
-              <thead><tr><th>Variant</th><th class="num">Current</th><th class="num">New</th></tr></thead>
+              <thead><tr><th>Variant</th><th class="num">Price</th><th class="num">Discounted Price</th></tr></thead>
               <tbody>
-                <tr><td>Iced Latte · Regular</td><td class="num">Rp 28,000–30,000</td><td class="num">Rp 32,000</td></tr>
-                <tr><td>Iced Latte · Large</td><td class="num">Rp 34,000</td><td class="num">Rp 38,000</td></tr>
-                <tr><td>Hot Latte · Regular</td><td class="num">Rp 26,000</td><td class="num">Rp 29,000</td></tr>
+                <tr><td>Iced Latte · Regular</td><td class="num"><span class="input" style="display:inline-block">32.000</span></td><td class="num"><span class="input" style="display:inline-block">28.000</span></td></tr>
+                <tr><td>Iced Latte · Large</td><td class="num"><span class="input" style="display:inline-block">38.000</span></td><td class="num"><span class="input" style="display:inline-block">—</span></td></tr>
               </tbody>
             </table>
-            <div class="mock-row"><span class="mbtn ghost">Back</span><span class="mbtn">Confirm &amp; apply</span></div>
+            <div class="mock-row"><span class="sub">Edit prices, then save</span><span class="mbtn">Save</span></div>
+            <div class="modal-mock" hidden>
+              <div class="modal-card">
+                <h5>Confirm Pricing</h5>
+                <span class="sub">Please confirm the process before leaving</span>
+                <dl class="confirm-list"></dl>
+                <div class="mock-row"><span class="mbtn ghost">Cancel</span><span class="mbtn">Confirm &amp; Save</span></div>
+              </div>
+            </div>
           </div>
           <div class="insight">A preview step stops one bulk edit from quietly repricing many stores.</div>
           </div>
@@ -141,19 +147,24 @@
       </div>
       <div>
         <div class="mock m-orange">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="url">email · material delivery</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">email · delivery DLV-0815</span></div>
           <div class="mock-body">
-            <h5>Delivery DLV-0815 is on its way</h5>
-            <div class="grid-2">
-              <div class="card-mini"><span class="sub">From</span><b style="font-size:14px">Central Kitchen</b></div>
-              <div class="card-mini"><span class="sub">To</span><b style="font-size:14px">Outlet Dago</b></div>
+            <div class="grid-3">
+              <div class="card-mini"><span class="sub">From</span><b style="font-size:14px">Central Kitchen</b><span class="sub mono">CK-01</span></div>
+              <div class="card-mini"><span class="sub">To</span><b style="font-size:14px">Outlet Dago</b><span class="sub mono">DG-02</span></div>
+              <div class="card-mini"><span class="sub">Created</span><b style="font-size:14px">12 Jun 2026</b><span class="sub">09:20</span></div>
             </div>
+            <span class="sub"><b>Item Details</b></span>
             <table>
-              <thead><tr><th>Item</th><th class="num">Qty</th><th>Unit</th></tr></thead>
+              <thead><tr><th>Item Code</th><th>Variant</th><th class="num">Quantity</th></tr></thead>
+              <tbody><tr><td class="mono">CK-CB-01</td><td>Cold brew 1L</td><td class="num">12</td></tr></tbody>
+            </table>
+            <span class="sub"><b>Material Details</b></span>
+            <table>
+              <thead><tr><th>Material</th><th class="num">Quantity</th></tr></thead>
               <tbody>
-                <tr><td>Fresh milk</td><td class="num">24</td><td>litre</td></tr>
-                <tr><td>Espresso beans</td><td class="num">5</td><td>kg</td></tr>
-                <tr><td>Cups 16oz</td><td class="num">10</td><td>pack</td></tr>
+                <tr><td>Fresh milk</td><td class="num">24 litre</td></tr>
+                <tr><td>Espresso beans</td><td class="num">5 kg</td></tr>
               </tbody>
             </table>
           </div>
@@ -189,6 +200,6 @@
 </main>
 
 <script src="../js/main.js?v=6"></script>
-<script src="../js/i18n.js?v=2"></script>
+<script src="../js/i18n.js?v=3"></script>
 </body>
 </html>

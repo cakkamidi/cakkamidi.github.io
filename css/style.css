@@ -435,3 +435,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 .lang-switch button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--line-2) 0 0 0 1px inset; }
 .lang-switch button:not([aria-pressed="true"]) svg { opacity: .55; }
 @media (max-width: 760px) { .lang-switch button span { display: none; } .lang-switch { margin-right: 8px; } }
+
+/* mock helpers: steppers and a dialog inside a mock */
+.qty { display: inline-flex; align-items: center; gap: 8px; }
+.qbtn { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; border: 1px solid #cbd5e1; font-weight: 700; cursor: pointer; user-select: none; }
+.modal-mock { position: absolute; inset: 0; background: rgba(15,23,42,.45); display: grid; place-items: center; }
+.modal-mock[hidden] { display: none; }
+.modal-card { background: #fff; color: #0f172a; border-radius: 12px; padding: 16px; display: grid; gap: 10px; width: min(300px, 90%); box-shadow: 0 12px 32px rgba(0,0,0,.3); text-align: center; }
+.modal-card .mock-row { justify-content: center; gap: 8px; }
