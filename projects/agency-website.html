@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agency Website &amp; Design Gallery | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: my agency's website, a design inspiration gallery built with Astro and TypeScript, a git-based CMS and automatic deploys.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=8">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo"><span class="logo__mark">MH</span><span class="logo__name">M. Hamidy C. C. Al Haque</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">My agency · Nov 2026 · Sole developer</p>
+    <h1>Agency website &amp; design gallery</h1>
+    <p class="lede">
+      Our agency's site doubles as a gallery of website designs that prospects can browse and pick from.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Co-founder, sole developer</dd></div>
+      <div><dt>Stack</dt><dd>Astro, TypeScript (strict)</dd></div>
+      <div><dt>Content</dt><dd>Sveltia CMS (git-based)</dd></div>
+      <div><dt>My commits</dt><dd>74 in one week</dd></div>
+    </dl>
+    <p class="note">Screens are mockups. The agency and its clients aren't named here.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>A browsable design catalog</h3>
+        <ul>
+          <li>Catalog with search, sort (newest, picks) and category pages</li>
+          <li>Curated "picks" that hide weak or half-empty designs</li>
+          <li>Home banner of gliding design tiles, tuned for desktop and phone</li>
+        </ul>
+        <div class="tags"><span>Astro</span><span>TypeScript</span><span>Responsive UI</span></div>
+      </div>
+      <div>
+        <div class="mock m-orange">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">/katalog?sort=terbaru</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><div class="field" style="flex:1"><div class="input">Search designs…</div></div><span class="mbtn ghost">Newest ▾</span></div>
+            <div class="grid-3">
+              <div class="card-mini" style="height:64px;background:linear-gradient(135deg,var(--surface-3),var(--slate))"></div>
+              <div class="card-mini" style="height:64px;background:linear-gradient(135deg,var(--slate),var(--surface-3))"></div>
+              <div class="card-mini" style="height:64px;background:linear-gradient(135deg,var(--surface-3),var(--surface-2))"></div>
+            </div>
+            <div class="mock-row"><span class="pill info">Construction</span><span class="pill info">Energy</span><span class="pill info">Manufacturing</span></div>
+          </div>
+          <div class="insight">Prospects browse real designs before a sales call.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Edit without a developer</h3>
+        <ul>
+          <li>Content lives in the repo and is edited through a git-based CMS</li>
+          <li>GitHub Actions builds and deploys to cPanel on every merge</li>
+          <li>Type checks, ESLint and Prettier on every change; SEO meta on every page</li>
+        </ul>
+        <div class="tags"><span>CI/CD</span><span>GitHub Actions</span><span>Headless CMS</span></div>
+      </div>
+      <div>
+        <div class="mock m-orange">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">deploy pipeline</span></div>
+          <div class="mock-body">
+            <div class="flow">
+              <span class="step">CMS edit</span><span class="arrow">→</span>
+              <span class="step">Commit</span><span class="arrow">→</span>
+              <span class="step">Check + lint</span><span class="arrow">→</span>
+              <span class="step">Build</span><span class="arrow">→</span>
+              <span class="step">cPanel</span>
+            </div>
+          </div>
+          <div class="insight">Content edits go live without touching code or the server.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="financial-distress.html">← Financial distress prediction</a>
+    <a href="lead-finder.html">Next: Google Maps lead finder →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=6"></script>
+</body>
+</html>

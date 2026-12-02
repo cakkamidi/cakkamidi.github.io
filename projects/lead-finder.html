@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Maps Lead Finder | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: a lead finder that pulls businesses from Google Maps, scores their websites and sends prospects to a Google Sheet.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=8">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo"><span class="logo__mark">MH</span><span class="logo__name">M. Hamidy C. C. Al Haque</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">My agency · Nov 2026 · Built with my co-founder</p>
+    <h1>Google Maps lead finder</h1>
+    <p class="lede">
+      Finds local businesses on Google Maps, checks whether their website needs work, and sends the good prospects to a shared sheet.
+    </p>
+    <dl class="meta">
+      <div><dt>Role</dt><dd>Co-built with my co-founder</dd></div>
+      <div><dt>Stack</dt><dd>JavaScript, Google Sheets</dd></div>
+      <div><dt>Output</dt><dd>Scored, de-duplicated leads</dd></div>
+      <div><dt>Users</dt><dd>Our sales outreach</dd></div>
+    </dl>
+    <p class="note">Screens are mockups with sample data.</p>
+  </section>
+
+  <section class="cs-section">
+    <h2>What it does</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Scores each business's website</h3>
+        <p>Each lead gets one of five website labels, from "none" to "good enough".</p>
+        <ul>
+          <li>Weak signs: no HTTPS, old © year, thin content, no WhatsApp or contact form, free email, no licences</li>
+          <li>Two or more weak signs means "needs upgrade"</li>
+          <li>Thresholds are settings, not code changes</li>
+        </ul>
+        <div class="tags"><span>Rules engine</span><span>Scoring</span><span>Lead qualification</span></div>
+      </div>
+      <div>
+        <div class="mock m-sky">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">sheet › Prospects</span></div>
+          <div class="mock-body">
+            <div class="table-scroll"><table>
+              <thead><tr><th>Business</th><th>Has website?</th><th>Notes</th></tr></thead>
+              <tbody>
+                <tr><td>CV Karya Beton</td><td><span class="pill bad">None</span></td><td>—</td></tr>
+                <tr><td>PT Sinar Teknik</td><td><span class="pill warn">Needs upgrade</span></td><td>no HTTPS · © 2019</td></tr>
+                <tr><td>Toko Baja Jaya</td><td><span class="pill info">Social only</span></td><td>Instagram</td></tr>
+                <tr><td>PT Mitra Konstruksi</td><td><span class="pill ok">Good enough</span></td><td>—</td></tr>
+              </tbody>
+            </table></div>
+          </div>
+          <div class="insight">Sales starts with businesses whose website clearly needs help.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>Clean data in the sheet</h3>
+        <ul>
+          <li>The same business is never added twice</li>
+          <li>Keyword suggestions and a search history</li>
+          <li>Construction-licence lookup for contractor leads</li>
+        </ul>
+        <div class="tags"><span>Deduplication</span><span>Google Sheets</span><span>Automation</span></div>
+      </div>
+      <div>
+        <div class="mock m-sky">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">lead search</span></div>
+          <div class="mock-body">
+            <div class="grid-2">
+              <div class="field"><label>Keyword</label><div class="input focus">kontraktor bangunan</div></div>
+              <div class="field"><label>Area</label><div class="input">Bandung</div></div>
+            </div>
+            <div class="alert ok">48 found · 31 new · 17 already in the sheet (skipped)</div>
+          </div>
+          <div class="insight">Re-running a search never creates duplicate leads.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="agency-website.html">← Agency website</a>
+    <a href="../index.html#work">All case studies →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=6"></script>
+</body>
+</html>

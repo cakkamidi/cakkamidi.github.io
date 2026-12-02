@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/style.css?v=8">
 </head>
 <body>
 
@@ -72,7 +72,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Selected work</h2>
-        <p>Mockups with sample data. Real code and data are private.</p>
+        <p>Most impactful first. Mockups use sample data.</p>
       </div>
 
       <div class="filters" role="toolbar" aria-label="Filter case studies">
@@ -85,32 +85,10 @@
 
       <div class="project-grid">
 
-        <!-- Ordering & POS -->
-        <a class="project-card" data-category="backend product" href="projects/ordering-platform.html">
-          <div class="thumb" aria-hidden="true">
-            <div class="mock m-orange">
-              <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / modifier groups</span></div>
-              <div class="mock-body">
-                <div class="mock-row"><h5>Iced Latte · Modifier groups</h5><span class="mbtn">Save order</span></div>
-                <div class="drag">Milk choice <span class="sub">· required · 1</span></div>
-                <div class="drag lift">Sweetness level <span class="sub">· required · 1</span></div>
-                <div class="drag">Extra shot <span class="sub">· optional · 0–2</span></div>
-                <div class="drag">Toppings <span class="sub">· optional · 0–3</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="body">
-            <span class="kind">Stamps · Backend &amp; integrations</span>
-            <h3>F&amp;B ordering and POS platform</h3>
-            <p>Payment gateway webhooks, POS sync and catalog tools for a multi-store ordering system.</p>
-            <div class="tags"><span>Django</span><span>PostgreSQL</span><span>REST</span><span>Webhooks</span></div>
-            <span class="more">Read case study →</span>
-          </div>
-        </a>
-
         <!-- Field sales portal -->
-        <a class="project-card" data-category="backend product" href="projects/field-sales-portal.html">
+        <a class="project-card featured lead" data-category="backend product" href="projects/field-sales-portal.html">
           <div class="thumb" aria-hidden="true">
+            <span class="pick">Top pick</span>
             <div class="mock m-green">
               <div class="mock-bar"><i></i><i></i><i></i><span class="url">portal / advance-payments / new</span></div>
               <div class="mock-body">
@@ -130,33 +108,56 @@
             <h3>Field sales &amp; distribution portal</h3>
             <p>Stock advance approvals, sales bonuses and faster reports for an FMCG sales network.</p>
             <div class="tags"><span>Django</span><span>Formsets</span><span>Background jobs</span><span>Sentry</span></div>
+            <span class="impact">103 commits · live sales network</span>
             <span class="more">Read case study →</span>
           </div>
         </a>
 
-        <!-- Loyalty -->
-        <a class="project-card" data-category="backend" href="projects/loyalty-platform.html">
+        <!-- Ordering & POS -->
+        <a class="project-card featured" data-category="backend product" href="projects/ordering-platform.html">
           <div class="thumb" aria-hidden="true">
-            <div class="mock m-violet">
-              <div class="mock-bar"><i></i><i></i><i></i><span class="url">merchant / members / statuses</span></div>
+            <span class="pick">Top pick</span>
+            <div class="mock m-orange">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">backoffice / catalog / modifier groups</span></div>
               <div class="mock-body">
-                <div class="mock-row"><h5>Membership statuses</h5><span class="mbtn ghost">+ Add status</span></div>
-                <table>
-                  <thead><tr><th>Status</th><th>Earn bonus</th><th class="num">Members</th></tr></thead>
-                  <tbody>
-                    <tr><td><span class="pill info">Silver</span></td><td>+0%</td><td class="num">12,480</td></tr>
-                    <tr><td><span class="pill warn">Gold</span></td><td>+25%</td><td class="num">3,215</td></tr>
-                    <tr><td><span class="pill ok">Platinum</span></td><td>+50%</td><td class="num">640</td></tr>
-                  </tbody>
-                </table>
+                <div class="mock-row"><h5>Iced Latte · Modifier groups</h5><span class="mbtn">Save order</span></div>
+                <div class="drag">Milk choice <span class="sub">· required · 1</span></div>
+                <div class="drag lift">Sweetness level <span class="sub">· required · 1</span></div>
+                <div class="drag">Extra shot <span class="sub">· optional · 0–2</span></div>
+                <div class="drag">Toppings <span class="sub">· optional · 0–3</span></div>
               </div>
             </div>
           </div>
           <div class="body">
-            <span class="kind">Stamps · Loyalty &amp; CRM</span>
-            <h3>Loyalty membership statuses</h3>
-            <p>Membership statuses that drive bonuses, shipped with a data migration.</p>
-            <div class="tags"><span>Django</span><span>Migrations</span><span>Testing</span></div>
+            <span class="kind">Stamps · Backend &amp; integrations</span>
+            <h3>F&amp;B ordering and POS platform</h3>
+            <p>Payment gateway webhooks, POS sync and catalog tools for a multi-store ordering system.</p>
+            <div class="tags"><span>Django</span><span>PostgreSQL</span><span>REST</span><span>Webhooks</span></div>
+            <span class="impact">Payments + POS sync in production</span>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Team inbox -->
+        <a class="project-card featured" data-category="backend product" href="projects/team-inbox.html">
+          <div class="thumb" aria-hidden="true">
+            <span class="pick">Top pick</span>
+            <div class="mock m-green">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">inbox / conversations</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Budi · Sales line</h5><span class="pill info">Rina is viewing</span></div>
+                <div class="card-mini"><span class="sub">Customer · 09:41</span><br>Hi, can I get a quote for a company website?</div>
+                <div class="card-mini"><span class="sub">You · 09:43</span><br>Sure! What pages do you need?</div>
+                <div class="mock-row"><span class="pill ok">Lead</span><span class="sub">Reply window: 23h left</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">My agency · Laravel</span>
+            <h3>WhatsApp team inbox</h3>
+            <p>All business WhatsApp numbers in one shared inbox, on the official Cloud API.</p>
+            <div class="tags"><span>Laravel</span><span>Livewire</span><span>Webhooks</span><span>2FA</span></div>
+            <span class="impact">Built and shipped solo, end to end</span>
             <span class="more">Read case study →</span>
           </div>
         </a>
@@ -185,6 +186,7 @@
             <h3>Dealership workshop ERP</h3>
             <p>Workshop flows, dead-stock detection, OTP consent and automated reports.</p>
             <div class="tags"><span>ERP</span><span>Automation</span><span>UU PDP</span></div>
+            <span class="impact">Daily workshop ops at 2 car brands</span>
             <span class="more">Read case study →</span>
           </div>
         </a>
@@ -211,6 +213,62 @@
             <h3>Detect-and-avoid encounter simulation</h3>
             <p>Thousands of near-miss encounters simulated in parallel, with voice alerts.</p>
             <div class="tags"><span>Python</span><span>Parallel computing</span><span>APIs</span></div>
+            <span class="impact">Thousands of encounters per run</span>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Job search automation -->
+        <a class="project-card" data-category="backend data" href="projects/job-search-automation.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock m-blue">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">logs / collect_jobs</span></div>
+              <div class="mock-body">
+                <table>
+                  <thead><tr><th>Source</th><th class="num">Found</th><th class="num">Kept</th></tr></thead>
+                  <tbody>
+                    <tr><td>Workable</td><td class="num">214</td><td class="num">9</td></tr>
+                    <tr><td>Kalibrr</td><td class="num">120</td><td class="num">6</td></tr>
+                    <tr><td>Company boards (41)</td><td class="num">388</td><td class="num">4</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">Personal · Automation</span>
+            <h3>Job search automation</h3>
+            <p>Collects jobs from 12+ sources, filters them, and runs a phone apply flow from a sheet.</p>
+            <div class="tags"><span>Python</span><span>Apps Script</span><span>APIs</span></div>
+            <span class="impact">12+ sources, runs twice a day</span>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Loyalty -->
+        <a class="project-card" data-category="backend" href="projects/loyalty-platform.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock m-violet">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">merchant / members / statuses</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><h5>Membership statuses</h5><span class="mbtn ghost">+ Add status</span></div>
+                <table>
+                  <thead><tr><th>Status</th><th>Earn bonus</th><th class="num">Members</th></tr></thead>
+                  <tbody>
+                    <tr><td><span class="pill info">Silver</span></td><td>+0%</td><td class="num">12,480</td></tr>
+                    <tr><td><span class="pill warn">Gold</span></td><td>+25%</td><td class="num">3,215</td></tr>
+                    <tr><td><span class="pill ok">Platinum</span></td><td>+50%</td><td class="num">640</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">Stamps · Loyalty &amp; CRM</span>
+            <h3>Loyalty membership statuses</h3>
+            <p>Membership statuses that drive bonuses, shipped with a data migration.</p>
+            <div class="tags"><span>Django</span><span>Migrations</span><span>Testing</span></div>
+            <span class="impact">Data migration on a 14-year codebase</span>
             <span class="more">Read case study →</span>
           </div>
         </a>
@@ -238,6 +296,59 @@
             <h3>Financial distress prediction</h3>
             <p>A classifier chain with GA-tuned thresholds that misses fewer distressed companies.</p>
             <div class="tags"><span>Machine learning</span><span>Genetic algorithm</span><span>MATLAB</span></div>
+            <span class="impact">Fewer missed distress cases</span>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Agency website -->
+        <a class="project-card" data-category="backend" href="projects/agency-website.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock m-orange">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">/katalog?sort=terbaru</span></div>
+              <div class="mock-body">
+                <div class="mock-row"><div class="field" style="flex:1"><div class="input">Search designs…</div></div><span class="mbtn ghost">Newest ▾</span></div>
+                <div class="grid-3">
+                  <div class="card-mini" style="height:58px;background:linear-gradient(135deg,var(--surface-3),var(--slate))"></div>
+                  <div class="card-mini" style="height:58px;background:linear-gradient(135deg,var(--slate),var(--surface-3))"></div>
+                  <div class="card-mini" style="height:58px;background:linear-gradient(135deg,var(--surface-3),var(--surface-2))"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">My agency · Web</span>
+            <h3>Agency website &amp; design gallery</h3>
+            <p>Astro site with a git-based CMS and automatic deploys.</p>
+            <div class="tags"><span>Astro</span><span>TypeScript</span><span>CI/CD</span></div>
+            <span class="impact">74 commits in a week, auto-deploys</span>
+            <span class="more">Read case study →</span>
+          </div>
+        </a>
+
+        <!-- Lead finder -->
+        <a class="project-card" data-category="product data" href="projects/lead-finder.html">
+          <div class="thumb" aria-hidden="true">
+            <div class="mock m-sky">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="url">sheet › Prospects</span></div>
+              <div class="mock-body">
+                <table>
+                  <thead><tr><th>Business</th><th>Has website?</th></tr></thead>
+                  <tbody>
+                    <tr><td>CV Karya Beton</td><td><span class="pill bad">None</span></td></tr>
+                    <tr><td>PT Sinar Teknik</td><td><span class="pill warn">Needs upgrade</span></td></tr>
+                    <tr><td>PT Mitra Konstruksi</td><td><span class="pill ok">Good enough</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="body">
+            <span class="kind">My agency · Sales tooling</span>
+            <h3>Google Maps lead finder</h3>
+            <p>Finds local businesses and scores whether their website needs work.</p>
+            <div class="tags"><span>JavaScript</span><span>Google Sheets</span><span>Scoring</span></div>
+            <span class="impact">Co-built sales prospecting tool</span>
             <span class="more">Read case study →</span>
           </div>
         </a>
@@ -257,12 +368,12 @@
         <article class="track">
           <span class="num">01</span>
           <h3>Backend / Fullstack</h3>
-          <span class="proof">Ordering platform, field sales portal, loyalty</span>
+          <span class="proof">Team inbox, ordering platform, field sales portal</span>
         </article>
         <article class="track">
           <span class="num">02</span>
           <h3>Product owner / BA</h3>
-          <span class="proof">Field sales portal, dealership ERP</span>
+          <span class="proof">Field sales portal, lead finder, dealership ERP</span>
         </article>
         <article class="track">
           <span class="num">03</span>
@@ -272,7 +383,7 @@
         <article class="track">
           <span class="num">04</span>
           <h3>Data &amp; ML</h3>
-          <span class="proof">Thesis, DAA simulation, image segmentation</span>
+          <span class="proof">Thesis, DAA simulation, job search pipeline</span>
         </article>
       </div>
     </div>
@@ -285,6 +396,11 @@
         <h2>Where I've worked</h2>
       </div>
       <div class="timeline">
+        <div class="tl-item">
+          <span class="when">Aug 2026 – now</span>
+          <h3>Co-founder &amp; sole developer <small>· my own digital agency (team of 2)</small></h3>
+          <a href="projects/team-inbox.html">Case studies →</a>
+        </div>
         <div class="tl-item">
           <span class="when">Apr 2026 – Jul 2026</span>
           <h3>Software Developer <small>· Stamps</small></h3>
@@ -349,6 +465,18 @@
           <p>Cheapest route within K stops (Bellman-Ford), tested.</p>
           <div class="tags"><span>Python</span><span>Algorithms</span><span>pytest</span></div>
           <a href="https://github.com/cakkamidi/cheapest-flight-problem" target="_blank" rel="noopener">View repo →</a>
+        </div>
+        <div class="repo">
+          <h4>cell-image-segmentation</h4>
+          <p>K-means segmentation of cell images: OpenCV vs from-scratch NumPy.</p>
+          <div class="tags"><span>Python</span><span>OpenCV</span><span>NumPy</span></div>
+          <a href="https://github.com/cakkamidi/cell-image-segmentation" target="_blank" rel="noopener">View repo →</a>
+        </div>
+        <div class="repo">
+          <h4>children-autism-classification</h4>
+          <p>KNN, Naive Bayes and decision trees, and how feature scaling changes them.</p>
+          <div class="tags"><span>scikit-learn</span><span>Jupyter</span></div>
+          <a href="https://github.com/cakkamidi/children-autism-classification" target="_blank" rel="noopener">View repo →</a>
         </div>
       </div>
     </div>

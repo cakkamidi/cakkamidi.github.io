@@ -1,5 +1,5 @@
 /*
- * Same dark, quiet mood as digitalsolution.id (deep navy, soft shadows, few words),
+ * Dark, quiet mood (deep navy, soft shadows, few words),
  * with its own identity: a mint accent, Space Grotesk headings, rounded-rectangle
  * buttons, a dot-grid backdrop and a tilted stack of mockups in the hero.
  * Change colours here, not inside components.
@@ -407,3 +407,23 @@ footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wr
 .contact-links a.wa:hover { filter: brightness(1.05); }
 .contact-links a:first-child:not(.wa) { background: var(--surface-2); color: var(--ink-2); }
 .contact-links a span:last-child { color: inherit; opacity: .8; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+
+/* ============ IMPACT ORDER ============ */
+.project-card .impact {
+  order: 4; font-size: 12px; font-weight: 600; color: var(--ink-2);
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 2px;
+}
+.project-card .impact::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.pick {
+  position: absolute; top: 12px; right: 12px; z-index: 2;
+  font-size: 11px; font-weight: 700; letter-spacing: .02em;
+  padding: 4px 10px; border-radius: var(--radius-pill);
+  background: var(--accent); color: var(--bg);
+}
+.project-card.featured .thumb { box-shadow: var(--accent-line) 0 0 0 1px inset; }
+@media (min-width: 760px) {
+  .project-card.lead { grid-column: span 2; }
+  .project-card.lead .thumb { height: 300px; }
+  .project-card.lead .thumb .mock { max-width: 640px; margin-inline: auto; }
+  .project-card.lead h3 { font-size: 18px; }
+}

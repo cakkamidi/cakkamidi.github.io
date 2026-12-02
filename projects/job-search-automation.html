@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Search Automation | M. Hamidy C. C. Al Haque</title>
+  <meta name="description" content="Case study: a Python and Apps Script pipeline that collects jobs from 12+ sources, filters and scores them, and runs a phone-friendly apply flow from a Google Sheet.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=8">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="wrap">
+    <a href="../index.html" class="logo"><span class="logo__mark">MH</span><span class="logo__name">M. Hamidy C. C. Al Haque</span></a>
+    <nav><a href="../index.html#work">All case studies</a><a href="../index.html#contact" class="nav-cta">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cs-hero">
+    <a class="back" href="../index.html#work">← Back to work</a>
+    <p class="eyebrow">Personal project · Nov 2026</p>
+    <h1>Job search automation</h1>
+    <p class="lede">
+      A pipeline that collects jobs from 12+ sources twice a day, filters them by my rules, and lets me review and apply from my phone.
+    </p>
+    <dl class="meta">
+      <div><dt>Stack</dt><dd>Python, Google Apps Script</dd></div>
+      <div><dt>Sources</dt><dd>12+ job APIs and boards</dd></div>
+      <div><dt>Runs</dt><dd>Windows scheduler, twice daily</dd></div>
+      <div><dt>Commits</dt><dd>19, private repo</dd></div>
+    </dl>
+  </section>
+
+  <section class="cs-section">
+    <h2>What I built</h2>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>A collector that costs nothing to run</h3>
+        <ul>
+          <li>Public APIs: Workable, Kalibrr, Glints, Greenhouse, Lever, Ashby, Tech in Asia and remote boards</li>
+          <li>Filters by role, seniority, age, city and a pay floor per city; drops duplicates</li>
+          <li>Finds new company career boards on its own each week</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>APIs</span><span>Data pipeline</span></div>
+      </div>
+      <div>
+        <div class="mock m-blue">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">logs / collect_jobs</span></div>
+          <div class="mock-body">
+            <table>
+              <thead><tr><th>Source</th><th class="num">Found</th><th class="num">Kept</th></tr></thead>
+              <tbody>
+                <tr><td>Workable</td><td class="num">214</td><td class="num">9</td></tr>
+                <tr><td>Kalibrr</td><td class="num">120</td><td class="num">6</td></tr>
+                <tr><td>Company boards (41)</td><td class="num">388</td><td class="num">4</td></tr>
+                <tr><td>Remote boards</td><td class="num">96</td><td class="num">2</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="insight">Hundreds of ads in, a short list out.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="feature-text">
+        <h3>A sheet that works as an app</h3>
+        <ul>
+          <li>Apps Script web app receives rows with a secret key, assigns Job IDs and de-duplicates</li>
+          <li>Phone page: shortlist, skip, open ad, copy cover letter, mark applied</li>
+          <li>Hourly Gmail watcher logs recruiter replies next to each job</li>
+        </ul>
+        <div class="tags"><span>Apps Script</span><span>Web app</span><span>Gmail API</span></div>
+      </div>
+      <div>
+        <div class="mock m-blue">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">phone page</span></div>
+          <div class="mock-body">
+            <div class="mock-row"><h5>Backend Engineer · Bandung</h5><span class="pill ok">Fit 86</span></div>
+            <span class="sub">Rp 12–16M · Hybrid · posted 2 days ago</span>
+            <div class="mock-row"><span class="mbtn ghost">Skip</span><span class="mbtn ghost">Open ad</span><span class="mbtn">Shortlist</span></div>
+          </div>
+          <div class="insight">Reviewing a job takes one tap on the phone.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-text">
+        <h3>Tailored CVs without breaking the layout</h3>
+        <p>A script edits a copy of the master Word CV paragraph by paragraph, keeping the formatting, and the sheet turns it into a PDF.</p>
+        <div class="tags"><span>Word XML</span><span>Document automation</span></div>
+      </div>
+      <div>
+        <div class="mock m-blue">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="url">tailored / J26112701</span></div>
+          <div class="mock-body">
+            <div class="flow"><span class="step">Master CV</span><span class="arrow">→</span><span class="step">Rules for this ad</span><span class="arrow">→</span><span class="step">Tailored .docx</span><span class="arrow">→</span><span class="step">PDF</span></div>
+          </div>
+          <div class="insight">Each application gets a CV matched to the ad's wording.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-cs">
+    <a href="daa-simulation.html">← Detect-and-avoid simulation</a>
+    <a href="loyalty-platform.html">Next: Loyalty membership statuses →</a>
+  </nav>
+</main>
+
+<script src="../js/main.js?v=6"></script>
+</body>
+</html>
